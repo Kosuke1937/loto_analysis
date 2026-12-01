@@ -1,0 +1,257 @@
+{
+  "draw": 1415,
+  "date": "2026-12-01",
+  "result": {
+    "main": [
+      13,
+      14,
+      22,
+      24,
+      31
+    ],
+    "bonus": 30,
+    "source": "User-supplied screenshot IMG_3282.jpeg, captured 20:36 JST; no prize breakdown shown"
+  },
+  "model": "Prioritized draw1409 purchased 4-match architecture, but candidate generator is reconstructed/proxy, not full original selector",
+  "purchase_status": "unconfirmed",
+  "original_predraw_10": [
+    {
+      "ticket": 1,
+      "numbers": [
+        1,
+        4,
+        16,
+        27,
+        31
+      ],
+      "matched": [
+        31
+      ],
+      "matched_count": 1,
+      "bonus_matches": false
+    },
+    {
+      "ticket": 2,
+      "numbers": [
+        5,
+        10,
+        12,
+        29,
+        30
+      ],
+      "matched": [],
+      "matched_count": 0,
+      "bonus_matches": true
+    },
+    {
+      "ticket": 3,
+      "numbers": [
+        1,
+        9,
+        11,
+        22,
+        29
+      ],
+      "matched": [
+        22
+      ],
+      "matched_count": 1,
+      "bonus_matches": false
+    },
+    {
+      "ticket": 4,
+      "numbers": [
+        6,
+        8,
+        21,
+        27,
+        29
+      ],
+      "matched": [],
+      "matched_count": 0,
+      "bonus_matches": false
+    },
+    {
+      "ticket": 5,
+      "numbers": [
+        13,
+        15,
+        16,
+        26,
+        27
+      ],
+      "matched": [
+        13
+      ],
+      "matched_count": 1,
+      "bonus_matches": false
+    },
+    {
+      "ticket": 6,
+      "numbers": [
+        1,
+        12,
+        17,
+        21,
+        28
+      ],
+      "matched": [],
+      "matched_count": 0,
+      "bonus_matches": false
+    },
+    {
+      "ticket": 7,
+      "numbers": [
+        4,
+        5,
+        17,
+        27,
+        29
+      ],
+      "matched": [],
+      "matched_count": 0,
+      "bonus_matches": false
+    },
+    {
+      "ticket": 8,
+      "numbers": [
+        3,
+        7,
+        14,
+        21,
+        30
+      ],
+      "matched": [
+        14
+      ],
+      "matched_count": 1,
+      "bonus_matches": true
+    },
+    {
+      "ticket": 9,
+      "numbers": [
+        11,
+        14,
+        21,
+        28,
+        31
+      ],
+      "matched": [
+        14,
+        31
+      ],
+      "matched_count": 2,
+      "bonus_matches": false
+    },
+    {
+      "ticket": 10,
+      "numbers": [
+        10,
+        11,
+        17,
+        30,
+        31
+      ],
+      "matched": [
+        31
+      ],
+      "matched_count": 1,
+      "bonus_matches": true
+    }
+  ],
+  "overall": {
+    "max_main_match": 2,
+    "winning_numbers_in_union": [
+      13,
+      14,
+      22,
+      31
+    ],
+    "winning_numbers_missing": [
+      24
+    ],
+    "number_recall": "4/5",
+    "correct_pairs": [
+      [
+        14,
+        31
+      ]
+    ],
+    "pair_recall": "1/10",
+    "triple_recall": "0/10",
+    "bonus_in_tickets": [
+      2,
+      8,
+      10
+    ],
+    "winning_sum": 104,
+    "winning_band": "0-2-2-1",
+    "winning_flow_coarse": "2-0-0",
+    "winning_flow_fine": "2-0-0-0-3",
+    "winning_band_tickets": [
+      9
+    ],
+    "winning_flow_tickets": [],
+    "winning_joint_cell_tickets": [],
+    "winning_band_occurrences_prior500": 18,
+    "winning_joint_cell_occurrences_prior500": 0,
+    "winning_joint_cell_candidates": 42,
+    "cell_zero_count_null_chance": 0.8837249609138176,
+    "winning_pair_score_prior300": 72,
+    "winning_triple_score_prior300": 10,
+    "winning_assembly_score": 122,
+    "winning_triple_competition_rank_in_cell": 11,
+    "winning_assembly_competition_rank_in_cell": 18,
+    "chosen_tickets_triple_score_minmax": [
+      18,
+      23
+    ],
+    "repeat_previous_main": [
+      24,
+      31
+    ],
+    "p_exactly_two_previous_main_under_fair_draw": 0.15302128761528094
+  },
+  "satellite_experiment": {
+    "ticket": 8,
+    "before": [
+      7,
+      9,
+      14,
+      21,
+      30
+    ],
+    "after": [
+      3,
+      7,
+      14,
+      21,
+      30
+    ],
+    "before_winner_matches": [
+      14
+    ],
+    "after_winner_matches": [
+      14
+    ],
+    "impact_on_max_match": 0,
+    "impact_on_winner_number_recall": 0,
+    "impact_on_winner_pair_recall": 0,
+    "prior_bonus_03_was_included": true
+  },
+  "theoretical_fair_draw": {
+    "p_any_ticket_matches_at_least3": 0.1829899182513198,
+    "p_no_ticket_matches_at_least3": 0.8170100817486802,
+    "p_any_ticket_matches_at_least4": 0.00770991872215454,
+    "p_any_ticket_matches5": 0.00005885434139049267
+  },
+  "diagnosis": [
+    "24 was a number from the immediately previous winning main numbers; unlike prior-bonus exclusion, there was no hard rule excluding 24, but score-and-diversification failed to select it",
+    "Ticket9 matched winning Band and contained 14+31, yet other winning numbers 13/22 were distributed across separate tickets; pair assembly failed",
+    "Zero previous observed occurrences for the 42-combination joint cell is mathematically normal: probability about 88.4% for zero sightings in 500 fair draws",
+    "Winner Triple support was 10 vs 18-23 in purchased candidates; that posthoc difference alone cannot establish predictive edge for low-support combinations",
+    "Diagonal 09 to03 in ticket8 produced no improvement; prior bonus03 did not win",
+    "Test missingness/portfolio assembly and full-cell coverage in un-used forward draws; do not tune after seeing winner"
+  ],
+  "current_model_policy": "Keep user-prioritized original draw1409 architecture as comparison baseline. Proposed new gates and satellite changes are research branches, not adopted."
+}
