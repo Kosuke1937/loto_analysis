@@ -253,5 +253,25 @@
     "Diagonal 09 to03 in ticket8 produced no improvement; prior bonus03 did not win",
     "Test missingness/portfolio assembly and full-cell coverage in un-used forward draws; do not tune after seeing winner"
   ],
-  "current_model_policy": "Keep user-prioritized original draw1409 architecture as comparison baseline. Proposed new gates and satellite changes are research branches, not adopted."
+  "current_model_policy": "Keep user-prioritized original draw1409 architecture as comparison baseline. Proposed new gates and satellite changes are research branches, not adopted.",
+  "structural_bottleneck": {
+    "candidate_selector_source": "create1415_primary.py (predraw saved in reproducibility bundle)",
+    "role_layers": [
+      "B",
+      "A",
+      "A",
+      "B",
+      "B",
+      "A",
+      "A",
+      "B",
+      "B",
+      "D"
+    ],
+    "last_tail_rare_slot_band_layer": "D",
+    "actual_winner_band_layer": "B",
+    "actual_winner_joint_state_prior500_count": 0,
+    "conclusion": "Tail/Rare final slot excludes Band B states even when a Joint Cell is unseen. Main B slots have positive Joint historical-frequency scores, and this winning Joint Cell is unlikely to rank highly; there is no proof that allowing B-tail would have selected the winner.",
+    "status": "diagnostic hypothesis; no automatic model change"
+  }
 }
