@@ -1,0 +1,22 @@
+{
+  "draw": 2160,
+  "date": "2026-12-03",
+  "status": "RESULT_NOT_VERIFIED",
+  "recordedAtJST": "2026-12-03 around 21:03–21:xx",
+  "method": "MiniLoto-inspired Main6+CoreFlowTail4, retrospective replay",
+  "forecast": "data/loto6-2160-reconstructed-blind.json",
+  "trainingHistoryThrough": 2159,
+  "confirmedForecastHas10Tickets": true,
+  "correctnessAudit": "Predicted portfolio 10 unique valid tickets covering all 43 numbers; pairwise max overlap1, fair p3+ 26.0152%, p5+ 0.03658%.",
+  "outcome": null,
+  "drawOutcomeAvailability": "Current web indexed pages for draw2160 still display a blank outcome or draw2159. Do not copy placeholders and do not infer #2160 numbers.",
+  "sourcePagesChecked": [
+    "https://www.syumimania.com/takarakuji/loto6-2160/",
+    "https://kujidata.jp/sokuhou",
+    "https://takarakuji.main.jp/bangou/index.php",
+    "https://takarakuji.rakuten.co.jp/backnumber/loto6/",
+    "https://loto6.jp/databases/resultsearch/2160"
+  ],
+  "purchaseStatus": "NOT VERIFIED; reconstruction was after drawing, not ticket purchase",
+  "noLeakageProtocol": "Only winning numbers through draw2159 used in generating forecast2160; record was saved before searching for 2160 outcome."
+}
