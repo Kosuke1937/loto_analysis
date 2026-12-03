@@ -1,0 +1,193 @@
+{
+  "draw": 2160,
+  "drawDate": "2026-12-03",
+  "reconstructedOn": "2026-12-03 after evening draw; outcome not checked yet",
+  "predictionStatus": "retrospective result-blind, not pre-draw historical proof",
+  "trainingDataEnds": 2159,
+  "priorDraw": [
+    2159,
+    "2026/11/30",
+    24,
+    32,
+    33,
+    34,
+    36,
+    40,
+    43,
+    1
+  ],
+  "method": "Same fixed Main6+Core2+Flow1+Tail1 algorithm fully replayed from frozen #2158 predraw; 160 xorshift-swap proposals, only improving and preserving geometry",
+  "sourceReconstructionMonday": "data/loto6-2159-reconstructed-blind.json",
+  "methodReplay2158Verified": true,
+  "tickets": [
+    [
+      4,
+      8,
+      30,
+      31,
+      41,
+      42
+    ],
+    [
+      10,
+      19,
+      20,
+      23,
+      24,
+      26
+    ],
+    [
+      12,
+      16,
+      17,
+      33,
+      34,
+      37
+    ],
+    [
+      6,
+      14,
+      15,
+      25,
+      28,
+      29
+    ],
+    [
+      7,
+      13,
+      27,
+      32,
+      35,
+      38
+    ],
+    [
+      1,
+      3,
+      11,
+      22,
+      26,
+      40
+    ],
+    [
+      6,
+      21,
+      23,
+      34,
+      36,
+      42
+    ],
+    [
+      2,
+      5,
+      32,
+      37,
+      39,
+      43
+    ],
+    [
+      2,
+      18,
+      21,
+      31,
+      33,
+      35
+    ],
+    [
+      9,
+      18,
+      25,
+      36,
+      39,
+      41
+    ]
+  ],
+  "baseline": [
+    [
+      4,
+      8,
+      30,
+      31,
+      41,
+      42
+    ],
+    [
+      10,
+      19,
+      20,
+      23,
+      24,
+      26
+    ],
+    [
+      12,
+      16,
+      17,
+      33,
+      34,
+      37
+    ],
+    [
+      6,
+      14,
+      15,
+      25,
+      28,
+      29
+    ],
+    [
+      7,
+      13,
+      27,
+      32,
+      35,
+      38
+    ],
+    [
+      1,
+      3,
+      11,
+      22,
+      26,
+      40
+    ],
+    [
+      9,
+      21,
+      34,
+      36,
+      42,
+      43
+    ],
+    [
+      2,
+      5,
+      6,
+      32,
+      33,
+      39
+    ],
+    [
+      2,
+      18,
+      21,
+      31,
+      35,
+      37
+    ],
+    [
+      18,
+      23,
+      25,
+      36,
+      39,
+      41
+    ]
+  ],
+  "swaps": 4,
+  "geometry": {
+    "all43NumbersUsed": true,
+    "maxPairwiseOverlap": 1,
+    "numberOfTickets": 10
+  },
+  "resultKnownAtConstruction": false
+}
