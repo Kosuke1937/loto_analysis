@@ -1,0 +1,715 @@
+{
+  "warning": "winning core is identified after result; ranks are diagnostics only, not predraw prediction",
+  "result": [
+    {
+      "draw": 1201,
+      "ticket": 3,
+      "ticket_numbers": [
+        2,
+        16,
+        21,
+        23,
+        30
+      ],
+      "winning": [
+        1,
+        2,
+        16,
+        23,
+        30
+      ],
+      "core": [
+        2,
+        16,
+        23,
+        30
+      ],
+      "wrong": 21,
+      "correct": 1,
+      "chosen": 1,
+      "correct_rank": 23,
+      "scores": {
+        "chosen": 43,
+        "correct": 19
+      },
+      "candidates": [
+        {
+          "number": 21,
+          "score": 43
+        },
+        {
+          "number": 28,
+          "score": 38
+        },
+        {
+          "number": 19,
+          "score": 37
+        },
+        {
+          "number": 27,
+          "score": 36
+        },
+        {
+          "number": 13,
+          "score": 34
+        },
+        {
+          "number": 4,
+          "score": 33
+        },
+        {
+          "number": 24,
+          "score": 33
+        },
+        {
+          "number": 3,
+          "score": 32
+        },
+        {
+          "number": 11,
+          "score": 31
+        },
+        {
+          "number": 14,
+          "score": 31
+        },
+        {
+          "number": 29,
+          "score": 31
+        },
+        {
+          "number": 17,
+          "score": 29
+        },
+        {
+          "number": 5,
+          "score": 27
+        },
+        {
+          "number": 7,
+          "score": 26
+        },
+        {
+          "number": 9,
+          "score": 26
+        },
+        {
+          "number": 10,
+          "score": 26
+        },
+        {
+          "number": 31,
+          "score": 26
+        },
+        {
+          "number": 6,
+          "score": 23
+        },
+        {
+          "number": 20,
+          "score": 23
+        },
+        {
+          "number": 18,
+          "score": 22
+        },
+        {
+          "number": 22,
+          "score": 22
+        },
+        {
+          "number": 25,
+          "score": 22
+        },
+        {
+          "number": 1,
+          "score": 19
+        },
+        {
+          "number": 8,
+          "score": 18
+        },
+        {
+          "number": 12,
+          "score": 18
+        },
+        {
+          "number": 26,
+          "score": 18
+        },
+        {
+          "number": 15,
+          "score": 16
+        }
+      ]
+    },
+    {
+      "draw": 1231,
+      "ticket": 7,
+      "ticket_numbers": [
+        1,
+        14,
+        21,
+        30,
+        31
+      ],
+      "winning": [
+        1,
+        14,
+        20,
+        21,
+        31
+      ],
+      "core": [
+        1,
+        14,
+        21,
+        31
+      ],
+      "wrong": 30,
+      "correct": 20,
+      "chosen": 5,
+      "correct_rank": 21,
+      "scores": {
+        "chosen": 34,
+        "correct": 21
+      },
+      "candidates": [
+        {
+          "number": 11,
+          "score": 41
+        },
+        {
+          "number": 3,
+          "score": 35
+        },
+        {
+          "number": 25,
+          "score": 35
+        },
+        {
+          "number": 26,
+          "score": 35
+        },
+        {
+          "number": 30,
+          "score": 34
+        },
+        {
+          "number": 2,
+          "score": 33
+        },
+        {
+          "number": 5,
+          "score": 32
+        },
+        {
+          "number": 9,
+          "score": 32
+        },
+        {
+          "number": 19,
+          "score": 31
+        },
+        {
+          "number": 23,
+          "score": 31
+        },
+        {
+          "number": 27,
+          "score": 30
+        },
+        {
+          "number": 7,
+          "score": 29
+        },
+        {
+          "number": 17,
+          "score": 29
+        },
+        {
+          "number": 29,
+          "score": 26
+        },
+        {
+          "number": 8,
+          "score": 25
+        },
+        {
+          "number": 13,
+          "score": 25
+        },
+        {
+          "number": 16,
+          "score": 25
+        },
+        {
+          "number": 4,
+          "score": 24
+        },
+        {
+          "number": 12,
+          "score": 21
+        },
+        {
+          "number": 18,
+          "score": 21
+        },
+        {
+          "number": 20,
+          "score": 21
+        },
+        {
+          "number": 24,
+          "score": 21
+        },
+        {
+          "number": 28,
+          "score": 20
+        },
+        {
+          "number": 10,
+          "score": 19
+        },
+        {
+          "number": 22,
+          "score": 19
+        },
+        {
+          "number": 6,
+          "score": 17
+        },
+        {
+          "number": 15,
+          "score": 13
+        }
+      ]
+    },
+    {
+      "draw": 1270,
+      "ticket": 5,
+      "ticket_numbers": [
+        2,
+        7,
+        16,
+        19,
+        27
+      ],
+      "winning": [
+        2,
+        7,
+        16,
+        19,
+        26
+      ],
+      "core": [
+        2,
+        7,
+        16,
+        19
+      ],
+      "wrong": 27,
+      "correct": 26,
+      "chosen": 2,
+      "correct_rank": 17,
+      "scores": {
+        "chosen": 44,
+        "correct": 27
+      },
+      "candidates": [
+        {
+          "number": 23,
+          "score": 44
+        },
+        {
+          "number": 27,
+          "score": 44
+        },
+        {
+          "number": 13,
+          "score": 38
+        },
+        {
+          "number": 28,
+          "score": 37
+        },
+        {
+          "number": 21,
+          "score": 35
+        },
+        {
+          "number": 31,
+          "score": 35
+        },
+        {
+          "number": 1,
+          "score": 34
+        },
+        {
+          "number": 11,
+          "score": 34
+        },
+        {
+          "number": 4,
+          "score": 33
+        },
+        {
+          "number": 3,
+          "score": 31
+        },
+        {
+          "number": 25,
+          "score": 31
+        },
+        {
+          "number": 18,
+          "score": 29
+        },
+        {
+          "number": 24,
+          "score": 29
+        },
+        {
+          "number": 30,
+          "score": 29
+        },
+        {
+          "number": 10,
+          "score": 28
+        },
+        {
+          "number": 5,
+          "score": 27
+        },
+        {
+          "number": 26,
+          "score": 27
+        },
+        {
+          "number": 29,
+          "score": 27
+        },
+        {
+          "number": 9,
+          "score": 26
+        },
+        {
+          "number": 17,
+          "score": 25
+        },
+        {
+          "number": 22,
+          "score": 25
+        },
+        {
+          "number": 14,
+          "score": 24
+        },
+        {
+          "number": 12,
+          "score": 23
+        },
+        {
+          "number": 8,
+          "score": 21
+        },
+        {
+          "number": 20,
+          "score": 21
+        },
+        {
+          "number": 6,
+          "score": 18
+        },
+        {
+          "number": 15,
+          "score": 17
+        }
+      ]
+    },
+    {
+      "draw": 1291,
+      "ticket": 2,
+      "ticket_numbers": [
+        1,
+        2,
+        11,
+        29,
+        31
+      ],
+      "winning": [
+        1,
+        2,
+        8,
+        11,
+        29
+      ],
+      "core": [
+        1,
+        2,
+        11,
+        29
+      ],
+      "wrong": 31,
+      "correct": 8,
+      "chosen": 1,
+      "correct_rank": 19,
+      "scores": {
+        "chosen": 43,
+        "correct": 25
+      },
+      "candidates": [
+        {
+          "number": 31,
+          "score": 43
+        },
+        {
+          "number": 14,
+          "score": 42
+        },
+        {
+          "number": 16,
+          "score": 36
+        },
+        {
+          "number": 19,
+          "score": 35
+        },
+        {
+          "number": 23,
+          "score": 35
+        },
+        {
+          "number": 4,
+          "score": 33
+        },
+        {
+          "number": 30,
+          "score": 33
+        },
+        {
+          "number": 25,
+          "score": 32
+        },
+        {
+          "number": 13,
+          "score": 31
+        },
+        {
+          "number": 3,
+          "score": 29
+        },
+        {
+          "number": 26,
+          "score": 29
+        },
+        {
+          "number": 27,
+          "score": 29
+        },
+        {
+          "number": 28,
+          "score": 29
+        },
+        {
+          "number": 5,
+          "score": 28
+        },
+        {
+          "number": 21,
+          "score": 28
+        },
+        {
+          "number": 22,
+          "score": 28
+        },
+        {
+          "number": 7,
+          "score": 26
+        },
+        {
+          "number": 9,
+          "score": 26
+        },
+        {
+          "number": 8,
+          "score": 25
+        },
+        {
+          "number": 20,
+          "score": 25
+        },
+        {
+          "number": 18,
+          "score": 24
+        },
+        {
+          "number": 12,
+          "score": 22
+        },
+        {
+          "number": 6,
+          "score": 21
+        },
+        {
+          "number": 10,
+          "score": 20
+        },
+        {
+          "number": 17,
+          "score": 20
+        },
+        {
+          "number": 24,
+          "score": 18
+        },
+        {
+          "number": 15,
+          "score": 17
+        }
+      ]
+    },
+    {
+      "draw": 1409,
+      "ticket": 1,
+      "ticket_numbers": [
+        7,
+        14,
+        21,
+        30,
+        31
+      ],
+      "winning": [
+        14,
+        21,
+        22,
+        30,
+        31
+      ],
+      "core": [
+        14,
+        21,
+        30,
+        31
+      ],
+      "wrong": 7,
+      "correct": 22,
+      "chosen": 8,
+      "correct_rank": 24,
+      "scores": {
+        "chosen": 31,
+        "correct": 20
+      },
+      "candidates": [
+        {
+          "number": 11,
+          "score": 41
+        },
+        {
+          "number": 27,
+          "score": 40
+        },
+        {
+          "number": 4,
+          "score": 35
+        },
+        {
+          "number": 29,
+          "score": 35
+        },
+        {
+          "number": 10,
+          "score": 32
+        },
+        {
+          "number": 12,
+          "score": 32
+        },
+        {
+          "number": 3,
+          "score": 31
+        },
+        {
+          "number": 7,
+          "score": 31
+        },
+        {
+          "number": 20,
+          "score": 31
+        },
+        {
+          "number": 1,
+          "score": 30
+        },
+        {
+          "number": 25,
+          "score": 29
+        },
+        {
+          "number": 18,
+          "score": 28
+        },
+        {
+          "number": 23,
+          "score": 28
+        },
+        {
+          "number": 13,
+          "score": 27
+        },
+        {
+          "number": 19,
+          "score": 27
+        },
+        {
+          "number": 9,
+          "score": 26
+        },
+        {
+          "number": 17,
+          "score": 26
+        },
+        {
+          "number": 28,
+          "score": 26
+        },
+        {
+          "number": 2,
+          "score": 25
+        },
+        {
+          "number": 5,
+          "score": 25
+        },
+        {
+          "number": 26,
+          "score": 24
+        },
+        {
+          "number": 6,
+          "score": 23
+        },
+        {
+          "number": 16,
+          "score": 22
+        },
+        {
+          "number": 22,
+          "score": 20
+        },
+        {
+          "number": 8,
+          "score": 19
+        },
+        {
+          "number": 24,
+          "score": 19
+        },
+        {
+          "number": 15,
+          "score": 16
+        }
+      ]
+    }
+  ]
+}
