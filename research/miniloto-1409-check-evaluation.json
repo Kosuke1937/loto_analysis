@@ -1,0 +1,2097 @@
+{
+  "created": "2026-12-15T04:08:08.537Z",
+  "start": 1330,
+  "end": 1359,
+  "aggregates": {
+    "base": {
+      "draws": 30,
+      "number": 119,
+      "pair": 56,
+      "triple": 5,
+      "atleast3": 4,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 0,
+      "loss": 0,
+      "interventions": 0
+    },
+    "random": {
+      "draws": 30,
+      "number": 125,
+      "pair": 59,
+      "triple": 5,
+      "atleast3": 5,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 10,
+      "loss": 10,
+      "interventions": 0
+    },
+    "cell": {
+      "draws": 30,
+      "number": 120,
+      "pair": 57,
+      "triple": 4,
+      "atleast3": 4,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 1,
+      "loss": 0,
+      "interventions": 30
+    },
+    "unseen": {
+      "draws": 30,
+      "number": 119,
+      "pair": 57,
+      "triple": 5,
+      "atleast3": 4,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 0,
+      "loss": 0,
+      "interventions": 30
+    },
+    "triple": {
+      "draws": 30,
+      "number": 120,
+      "pair": 57,
+      "triple": 4,
+      "atleast3": 4,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 0,
+      "loss": 0,
+      "interventions": 30
+    },
+    "coverage": {
+      "draws": 30,
+      "number": 120,
+      "pair": 56,
+      "triple": 5,
+      "atleast3": 4,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 0,
+      "loss": 0,
+      "interventions": 30
+    },
+    "satellite": {
+      "draws": 30,
+      "number": 122,
+      "pair": 55,
+      "triple": 4,
+      "atleast3": 4,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 0,
+      "loss": 0,
+      "interventions": 30
+    },
+    "geometry": {
+      "draws": 30,
+      "number": 119,
+      "pair": 58,
+      "triple": 5,
+      "atleast3": 4,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 0,
+      "loss": 0,
+      "interventions": 30
+    },
+    "bonus": {
+      "draws": 30,
+      "number": 122,
+      "pair": 57,
+      "triple": 5,
+      "atleast3": 4,
+      "atleast4": 0,
+      "atleast5": 0,
+      "gain": 1,
+      "loss": 0,
+      "interventions": 18
+    }
+  },
+  "details": [
+    {
+      "draw": 1330,
+      "winning_numbers": [
+        1,
+        13,
+        24,
+        25,
+        31
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1331,
+      "winning_numbers": [
+        9,
+        11,
+        13,
+        27,
+        28
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "triple": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1332,
+      "winning_numbers": [
+        12,
+        16,
+        17,
+        20,
+        25
+      ],
+      "models": {
+        "base": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "unseen": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "triple": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "coverage": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "satellite": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "geometry": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "bonus": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1333,
+      "winning_numbers": [
+        7,
+        11,
+        18,
+        25,
+        26
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1334,
+      "winning_numbers": [
+        3,
+        8,
+        21,
+        27,
+        29
+      ],
+      "models": {
+        "base": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cell": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1335,
+      "winning_numbers": [
+        12,
+        17,
+        18,
+        22,
+        31
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cell": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1336,
+      "winning_numbers": [
+        3,
+        20,
+        21,
+        24,
+        25
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1337,
+      "winning_numbers": [
+        3,
+        11,
+        17,
+        20,
+        22
+      ],
+      "models": {
+        "base": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cell": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1338,
+      "winning_numbers": [
+        13,
+        18,
+        21,
+        28,
+        31
+      ],
+      "models": {
+        "base": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cell": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1339,
+      "winning_numbers": [
+        6,
+        14,
+        21,
+        23,
+        31
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1340,
+      "winning_numbers": [
+        8,
+        19,
+        22,
+        24,
+        27
+      ],
+      "models": {
+        "base": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "unseen": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "triple": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "coverage": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "satellite": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "geometry": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "bonus": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1341,
+      "winning_numbers": [
+        5,
+        12,
+        16,
+        24,
+        28
+      ],
+      "models": {
+        "base": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "unseen": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "triple": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "coverage": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "geometry": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "bonus": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1342,
+      "winning_numbers": [
+        1,
+        9,
+        13,
+        19,
+        23
+      ],
+      "models": {
+        "base": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "unseen": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "triple": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "coverage": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "satellite": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "geometry": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1343,
+      "winning_numbers": [
+        4,
+        13,
+        22,
+        29,
+        30
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1344,
+      "winning_numbers": [
+        2,
+        5,
+        21,
+        24,
+        28
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cell": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1345,
+      "winning_numbers": [
+        3,
+        11,
+        14,
+        30,
+        31
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cell": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "triple": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1346,
+      "winning_numbers": [
+        5,
+        16,
+        20,
+        23,
+        30
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1347,
+      "winning_numbers": [
+        4,
+        16,
+        18,
+        27,
+        31
+      ],
+      "models": {
+        "base": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "unseen": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "triple": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "coverage": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "satellite": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "geometry": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1348,
+      "winning_numbers": [
+        4,
+        16,
+        20,
+        26,
+        28
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1349,
+      "winning_numbers": [
+        2,
+        3,
+        15,
+        28,
+        29
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cell": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1350,
+      "winning_numbers": [
+        2,
+        3,
+        11,
+        22,
+        28
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "cell": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1351,
+      "winning_numbers": [
+        4,
+        9,
+        10,
+        19,
+        29
+      ],
+      "models": {
+        "base": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "unseen": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "triple": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "coverage": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "satellite": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "geometry": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "bonus": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1352,
+      "winning_numbers": [
+        5,
+        8,
+        10,
+        11,
+        29
+      ],
+      "models": {
+        "base": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1353,
+      "winning_numbers": [
+        6,
+        11,
+        13,
+        14,
+        18
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cell": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1354,
+      "winning_numbers": [
+        11,
+        13,
+        15,
+        16,
+        26
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "triple": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1355,
+      "winning_numbers": [
+        3,
+        6,
+        10,
+        23,
+        27
+      ],
+      "models": {
+        "base": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cell": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1356,
+      "winning_numbers": [
+        6,
+        7,
+        20,
+        22,
+        24
+      ],
+      "models": {
+        "base": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cell": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1357,
+      "winning_numbers": [
+        7,
+        9,
+        21,
+        25,
+        28
+      ],
+      "models": {
+        "base": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1358,
+      "winning_numbers": [
+        1,
+        6,
+        22,
+        27,
+        29
+      ],
+      "models": {
+        "base": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cell": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1359,
+      "winning_numbers": [
+        1,
+        3,
+        15,
+        16,
+        20
+      ],
+      "models": {
+        "base": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cell": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "unseen": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "triple": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "coverage": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "satellite": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "geometry": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "bonus": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    }
+  ]
+}
