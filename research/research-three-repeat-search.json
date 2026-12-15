@@ -1,0 +1,139 @@
+{
+  "warning": "SEVERE hindsight: seed selected on all known repeat outcomes. Not an out-of-sample prediction or evidence of skill. Do not buy on this basis.",
+  "search_space": "previous winning combinations; 10 unique past draws per target; xorshift32 seed selected after seeing all repeat events",
+  "tested": 10601,
+  "selected": 10601,
+  "repeats": [
+    {
+      "draw": 345,
+      "earlier": 75,
+      "numbers": [
+        7,
+        14,
+        16,
+        17,
+        29
+      ]
+    },
+    {
+      "draw": 532,
+      "earlier": 147,
+      "numbers": [
+        5,
+        10,
+        21,
+        27,
+        28
+      ]
+    },
+    {
+      "draw": 858,
+      "earlier": 632,
+      "numbers": [
+        6,
+        14,
+        15,
+        25,
+        26
+      ]
+    },
+    {
+      "draw": 1045,
+      "earlier": 686,
+      "numbers": [
+        3,
+        5,
+        7,
+        10,
+        18
+      ]
+    },
+    {
+      "draw": 1310,
+      "earlier": 145,
+      "numbers": [
+        13,
+        14,
+        19,
+        24,
+        28
+      ]
+    }
+  ],
+  "hits": [
+    {
+      "draw": 345,
+      "earlier": 75,
+      "numbers": [
+        7,
+        14,
+        16,
+        17,
+        29
+      ]
+    },
+    {
+      "draw": 858,
+      "earlier": 632,
+      "numbers": [
+        6,
+        14,
+        15,
+        25,
+        26
+      ]
+    },
+    {
+      "draw": 1310,
+      "earlier": 145,
+      "numbers": [
+        13,
+        14,
+        19,
+        24,
+        28
+      ]
+    }
+  ],
+  "sums": {
+    "n": 1405,
+    "ge3": 267,
+    "ge4": 12,
+    "eq5": 3
+  },
+  "out": [
+    {
+      "draw": 345,
+      "w": [
+        7,
+        14,
+        16,
+        17,
+        29
+      ],
+      "ticket": 6
+    },
+    {
+      "draw": 858,
+      "w": [
+        6,
+        14,
+        15,
+        25,
+        26
+      ],
+      "ticket": 5
+    },
+    {
+      "draw": 1310,
+      "w": [
+        13,
+        14,
+        19,
+        24,
+        28
+      ],
+      "ticket": 7
+    }
+  ]
+}
