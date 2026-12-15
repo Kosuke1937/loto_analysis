@@ -1,0 +1,5130 @@
+{
+  "period": [
+    1117,
+    1416
+  ],
+  "sums": {
+    "pairmodel": {
+      "n": 300,
+      "ge3": 56,
+      "ge4": 3,
+      "eq5": 0,
+      "num": 1190,
+      "pair": 602,
+      "triple": 75,
+      "hits": []
+    },
+    "random": {
+      "n": 300,
+      "ge3": 63,
+      "ge4": 1,
+      "eq5": 0,
+      "num": 1249,
+      "pair": 605,
+      "triple": 71,
+      "hits": []
+    }
+  },
+  "details": [
+    {
+      "draw": 1117,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 6,
+          "triple": 4,
+          "best": 4
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1118,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1119,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1120,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1121,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1122,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1123,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1124,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1125,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1126,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1127,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1128,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1129,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1130,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1131,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1132,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1133,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1134,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1135,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1136,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1137,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1138,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1139,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1140,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1141,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1142,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1143,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1144,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1145,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 7,
+          "triple": 3,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1146,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1147,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1148,
+      "metrics": {
+        "pairmodel": {
+          "num": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1149,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1150,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1151,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1152,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1153,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1154,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1155,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1156,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1157,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1158,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1159,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1160,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1161,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1162,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1163,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1164,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1165,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1166,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1167,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1168,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1169,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1170,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1171,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1172,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1173,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1174,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1175,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1176,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1177,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1178,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1179,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1180,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1181,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1182,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1183,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1184,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1185,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1186,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1187,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1188,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1189,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1190,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1191,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1192,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1193,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1194,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1195,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1196,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1197,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1198,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1199,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1200,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1201,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1202,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1203,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1204,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1205,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1206,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1207,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1208,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1209,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1210,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1211,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1212,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1213,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1214,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1215,
+      "metrics": {
+        "pairmodel": {
+          "num": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1216,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1217,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1218,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1219,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1220,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1221,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1222,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1223,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1224,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1225,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1226,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1227,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1228,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1229,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1230,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1231,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1232,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1233,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1234,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1235,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1236,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1237,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1238,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1239,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1240,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1241,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1242,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1243,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1244,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1245,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1246,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1247,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1248,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1249,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1250,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1251,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1252,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1253,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1254,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1255,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1256,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1257,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1258,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1259,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1260,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1261,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1262,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1263,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 6,
+          "triple": 4,
+          "best": 4
+        }
+      }
+    },
+    {
+      "draw": 1264,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1265,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1266,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1267,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1268,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1269,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1270,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1271,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1272,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1273,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1274,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1275,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1276,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1277,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1278,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1279,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1280,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1281,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1282,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1283,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1284,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1285,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1286,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1287,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1288,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1289,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1290,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1291,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1292,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1293,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1294,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1295,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1296,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1297,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1298,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1299,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1300,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1301,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1302,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1303,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1304,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1305,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1306,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1307,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1308,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1309,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1310,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1311,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1312,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1313,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1314,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1315,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1316,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1317,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1318,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1319,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1320,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1321,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 7,
+          "triple": 4,
+          "best": 4
+        },
+        "random": {
+          "num": 5,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1322,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1323,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1324,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1325,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1326,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1327,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1328,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1329,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1330,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1331,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1332,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1333,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1334,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1335,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1336,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1337,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1338,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1339,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 7,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1340,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1341,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1342,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1343,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1344,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1345,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1346,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1347,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1348,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1349,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1350,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1351,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1352,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1353,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1354,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1355,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1356,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1357,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1358,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1359,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1360,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1361,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1362,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1363,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1364,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1365,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1366,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1367,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1368,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1369,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1370,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1371,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1372,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1373,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1374,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1375,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1376,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1377,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 7,
+          "triple": 4,
+          "best": 4
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1378,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1379,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1380,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1381,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1382,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1383,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1384,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1385,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1386,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 7,
+          "triple": 2,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1387,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1388,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1389,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1390,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1391,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1392,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1393,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1394,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1395,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1396,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1397,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1398,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 1399,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1400,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1401,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1402,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1403,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1404,
+      "metrics": {
+        "pairmodel": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1405,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1406,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1407,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1408,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 8,
+          "triple": 3,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1409,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1410,
+      "metrics": {
+        "pairmodel": {
+          "num": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1411,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1412,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "random": {
+          "num": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 1413,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1414,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1415,
+      "metrics": {
+        "pairmodel": {
+          "num": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 1416,
+      "metrics": {
+        "pairmodel": {
+          "num": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "random": {
+          "num": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    }
+  ]
+}
