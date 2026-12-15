@@ -1,0 +1,18 @@
+{
+  "n": 300,
+  "pair_only4": [
+    1201,
+    1231,
+    1291,
+    1409
+  ],
+  "random_only4": [
+    1263
+  ],
+  "both4": [],
+  "neither4": 295,
+  "pair_only3": 53,
+  "random_only3": 53,
+  "exploratory_two_sided_sign_test": 0.375,
+  "warning": "exploratory paired count; models and data previously searched, not an independent significance test"
+}
