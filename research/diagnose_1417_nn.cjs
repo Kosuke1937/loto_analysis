@@ -1,0 +1,6 @@
+const fs=require('fs'); const {spawnSync}=require('child_process');
+const original=fs.readFileSync('scripts/nn_hidden_predict_1417.mjs','utf8');
+const marker='let ans={};';
+const inject=`if(t===1417){let ranked=c.slice().sort((a,b)=>b.score-a.score||a.i-b.i);let triple=ranked.filter(x=>[21,22,25].every(n=>x.a.includes(n)));let exact=ranked.findIndex(x=>x.a.join(',')==='4,9,21,22,25');let rankP=Array.from({length:31},(_,i)=>({n:i+1,p:p[i]})).sort((a,b)=>b.p-a.p).map((x,i)=>({...x,rank:i+1}));console.log(JSON.stringify({poolSize:c.length,exactPoolRank:exact<0?null:exact+1,ranking:rankP,tripleCandidates:triple.map(x=>({numbers:x.a,rank:ranked.indexOf(x)+1,score:x.score})),nn6PoolRank:ranked.findIndex(x=>x.a.join(',')==='20,21,22,25,31')+1}));process.exit(0)}let ans={};`;
+if(!original.includes(marker))throw Error('original source changed');
+const file='scripts/.audit_1417_nn_temporary.mjs';try{fs.writeFileSync(file,original.replace(marker,inject));let p=spawnSync(process.execPath,[file],{encoding:'utf8'});if(p.status!==0)throw Error(p.stderr);let result=JSON.parse(p.stdout);fs.writeFileSync('research/audit-1417-nn-candidate-pool.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));}finally{if(fs.existsSync(file))fs.unlinkSync(file)}

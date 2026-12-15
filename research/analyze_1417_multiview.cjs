@@ -1,0 +1,10 @@
+const fs=require('fs');
+const scores=JSON.parse(fs.readFileSync('research/audit-1417-nn-candidate-pool.json')).ranking;
+const p=Object.fromEntries(scores.map(x=>[x.n,Math.log(x.p/(1-x.p))]));
+const win=[4,9,21,22,25], core=[21,22,25];
+const score=a=>a.reduce((s,n)=>s+p[n],0),ws=score(win);let all=0,rank=1,conditional=[];
+for(let a=1;a<=27;a++)for(let b=a+1;b<=28;b++)for(let c=b+1;c<=29;c++)for(let d=c+1;d<=30;d++)for(let e=d+1;e<=31;e++){let z=[a,b,c,d,e],s=score(z);all++;if(s>ws+1e-12)rank++;if(core.every(n=>z.includes(n)))conditional.push({numbers:z,score:s});}
+conditional.sort((a,b)=>b.score-a.score);let conditionalRank=conditional.findIndex(x=>x.numbers.join(',')===win.join(','))+1;
+const raw=fs.readdirSync('data').filter(x=>/^miniloto-chunk-\d+\.js$/.test(x)).flatMap(x=>{const m=fs.readFileSync('data/'+x,'utf8').match(/\.push\((\[\[.*\]\])\);/s);if(!m)throw Error('invalid chunk '+x);return JSON.parse(m[1])});const history=raw.filter(x=>x[0]>=1117&&x[0]<=1415);history.push([1416,'2026/12/08',11,13,17,25,26,20]);if(history.length!==300)throw Error('bad history '+history.length);
+let stats={n:0,adjacent:0,band2030:0,sum_le81:0,prev_overlap_one:0};const byDraw=new Map(raw.map(x=>[x[0],x]));byDraw.set(1416,history.at(-1));for(const row of history){let a=row.slice(2,7),b=byDraw.get(row[0]-1)?.slice(2,7);stats.n++;stats.adjacent+=+a.some((n,i)=>i>0&&n-a[i-1]===1);stats.band2030+=+(a.filter(n=>n<10).length===2&&a.filter(n=>n>=10&&n<20).length===0&&a.filter(n=>n>=20&&n<30).length===3&&a.every(n=>n<30));stats.sum_le81+=+(a.reduce((s,n)=>s+n,0)<=81);if(b)stats.prev_overlap_one+=+(a.filter(n=>b.includes(n)).length===1);else throw Error('missing previous');}
+const outputs={note:'Post-draw diagnosis, not a prediction; ranks use fixed pre-draw MLP scores.',mlp:{universe:all,winner_rank:rank,conditional_core:core,conditional_count:conditional.length,conditional_winner_rank:conditionalRank,conditional_top5:conditional.slice(0,5)},history_window:[1117,1416],history_stats:stats};fs.writeFileSync('research/audit-1417-multiview.json',JSON.stringify(outputs,null,2));console.log(JSON.stringify(outputs,null,2));

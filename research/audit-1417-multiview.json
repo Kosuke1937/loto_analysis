@@ -1,0 +1,77 @@
+{
+  "note": "Post-draw diagnosis, not a prediction; ranks use fixed pre-draw MLP scores.",
+  "mlp": {
+    "universe": 169911,
+    "winner_rank": 90706,
+    "conditional_core": [
+      21,
+      22,
+      25
+    ],
+    "conditional_count": 378,
+    "conditional_winner_rank": 237,
+    "conditional_top5": [
+      {
+        "numbers": [
+          21,
+          22,
+          25,
+          29,
+          31
+        ],
+        "score": -6.8976824780135315
+      },
+      {
+        "numbers": [
+          3,
+          21,
+          22,
+          25,
+          31
+        ],
+        "score": -6.909898521353442
+      },
+      {
+        "numbers": [
+          21,
+          22,
+          25,
+          28,
+          31
+        ],
+        "score": -6.9453317064769164
+      },
+      {
+        "numbers": [
+          11,
+          21,
+          22,
+          25,
+          31
+        ],
+        "score": -6.99273113779498
+      },
+      {
+        "numbers": [
+          21,
+          22,
+          25,
+          27,
+          31
+        ],
+        "score": -7.009616071717579
+      }
+    ]
+  },
+  "history_window": [
+    1117,
+    1416
+  ],
+  "history_stats": {
+    "n": 300,
+    "adjacent": 163,
+    "band2030": 12,
+    "sum_le81": 149,
+    "prev_overlap_one": 145
+  }
+}
