@@ -1,0 +1,3362 @@
+{
+  "totals": {
+    "base": {
+      "n": 60,
+      "flow": 24,
+      "band": 20,
+      "cell": 3,
+      "entrance": 51,
+      "cell_top150": 24
+    },
+    "random": {
+      "n": 60,
+      "flow": 24,
+      "band": 27,
+      "cell": 3
+    },
+    "cell": {
+      "n": 60,
+      "flow": 25,
+      "band": 21,
+      "cell": 3
+    },
+    "unseen": {
+      "n": 60,
+      "flow": 24,
+      "band": 21,
+      "cell": 3
+    },
+    "triple": {
+      "n": 60,
+      "flow": 27,
+      "band": 20,
+      "cell": 3
+    },
+    "coverage": {
+      "n": 60,
+      "flow": 25,
+      "band": 20,
+      "cell": 3
+    },
+    "satellite": {
+      "n": 60,
+      "flow": 24,
+      "band": 20,
+      "cell": 3
+    },
+    "geometry": {
+      "n": 60,
+      "flow": 23,
+      "band": 20,
+      "cell": 3
+    },
+    "bonus": {
+      "n": 60,
+      "flow": 23,
+      "band": 22,
+      "cell": 4
+    }
+  },
+  "details": [
+    {
+      "draw": 1300,
+      "part": "dev",
+      "winning_cell": "1-2-0|2-1-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 454,
+      "cell_population": 1344,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        }
+      }
+    },
+    {
+      "draw": 1301,
+      "part": "dev",
+      "winning_cell": "1-2-1|0-2-3-0",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1302,
+      "part": "dev",
+      "winning_cell": "0-3-1|1-3-1-0",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1303,
+      "part": "dev",
+      "winning_cell": "1-2-1|1-2-0-2",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 13,
+      "cell_population": 51,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1304,
+      "part": "dev",
+      "winning_cell": "1-1-2|3-0-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 85,
+      "cell_population": 204,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1305,
+      "part": "dev",
+      "winning_cell": "0-4-1|1-2-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 179,
+      "cell_population": 378,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1306,
+      "part": "dev",
+      "winning_cell": "2-2-1|2-0-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 8,
+      "cell_population": 60,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1307,
+      "part": "dev",
+      "winning_cell": "0-2-1|0-4-1-0",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1308,
+      "part": "dev",
+      "winning_cell": "1-2-1|2-2-1-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 524,
+      "cell_population": 730,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        }
+      }
+    },
+    {
+      "draw": 1309,
+      "part": "dev",
+      "winning_cell": "1-0-3|1-1-3-0",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1310,
+      "part": "dev",
+      "winning_cell": "0-3-1|0-3-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 104,
+      "cell_population": 300,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1311,
+      "part": "dev",
+      "winning_cell": "1-2-1|1-1-2-1",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1312,
+      "part": "dev",
+      "winning_cell": "1-3-0|0-3-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 161,
+      "cell_population": 238,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1313,
+      "part": "dev",
+      "winning_cell": "1-3-0|3-0-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 105,
+      "cell_population": 126,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        }
+      }
+    },
+    {
+      "draw": 1314,
+      "part": "dev",
+      "winning_cell": "0-4-0|0-1-3-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 10,
+      "cell_population": 18,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1315,
+      "part": "dev",
+      "winning_cell": "1-3-0|1-1-2-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 389,
+      "cell_population": 399,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1316,
+      "part": "dev",
+      "winning_cell": "0-2-2|2-3-0-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 314,
+      "cell_population": 360,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1317,
+      "part": "dev",
+      "winning_cell": "1-3-0|1-0-2-2",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 26,
+      "cell_population": 32,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1318,
+      "part": "dev",
+      "winning_cell": "1-2-1|2-1-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 628,
+      "cell_population": 945,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1319,
+      "part": "dev",
+      "winning_cell": "1-4-0|2-1-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 265,
+      "cell_population": 399,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1320,
+      "part": "dev",
+      "winning_cell": "0-4-0|3-0-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 145,
+      "cell_population": 220,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1321,
+      "part": "dev",
+      "winning_cell": "1-4-0|3-0-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 134,
+      "cell_population": 140,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1322,
+      "part": "dev",
+      "winning_cell": "1-1-2|1-2-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 290,
+      "cell_population": 410,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1323,
+      "part": "dev",
+      "winning_cell": "1-3-0|2-1-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 1423,
+      "cell_population": 1842,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1324,
+      "part": "dev",
+      "winning_cell": "0-3-0|2-1-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 163,
+      "cell_population": 168,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1325,
+      "part": "dev",
+      "winning_cell": "0-4-1|0-2-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 319,
+      "cell_population": 345,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1326,
+      "part": "dev",
+      "winning_cell": "1-4-0|2-2-1-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 173,
+      "cell_population": 660,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1327,
+      "part": "dev",
+      "winning_cell": "3-1-0|2-0-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 2,
+      "cell_population": 7,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1328,
+      "part": "dev",
+      "winning_cell": "1-1-0|1-2-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 328,
+      "cell_population": 376,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1329,
+      "part": "dev",
+      "winning_cell": "0-3-1|3-0-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 11,
+      "cell_population": 99,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1330,
+      "part": "check",
+      "winning_cell": "0-3-1|1-1-2-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 154,
+      "cell_population": 216,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1331,
+      "part": "check",
+      "winning_cell": "1-1-1|1-2-2-0",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1332,
+      "part": "check",
+      "winning_cell": "0-2-0|0-3-2-0",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1333,
+      "part": "check",
+      "winning_cell": "1-3-0|1-2-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 841,
+      "cell_population": 2268,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        }
+      }
+    },
+    {
+      "draw": 1334,
+      "part": "check",
+      "winning_cell": "0-3-0|2-0-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 14,
+      "cell_population": 66,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1335,
+      "part": "check",
+      "winning_cell": "0-4-1|0-3-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 147,
+      "cell_population": 210,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1336,
+      "part": "check",
+      "winning_cell": "0-3-1|1-0-4-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 177,
+      "cell_population": 231,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1337,
+      "part": "check",
+      "winning_cell": "2-3-0|1-2-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 413,
+      "cell_population": 420,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1338,
+      "part": "check",
+      "winning_cell": "0-2-1|0-2-2-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 85,
+      "cell_population": 180,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1339,
+      "part": "check",
+      "winning_cell": "2-2-0|1-1-2-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 277,
+      "cell_population": 641,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": true
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1340,
+      "part": "check",
+      "winning_cell": "0-4-0|1-1-3-0",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1341,
+      "part": "check",
+      "winning_cell": "1-2-0|1-2-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 302,
+      "cell_population": 1218,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1342,
+      "part": "check",
+      "winning_cell": "0-4-0|2-2-1-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 80,
+      "cell_population": 1680,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1343,
+      "part": "check",
+      "winning_cell": "1-3-0|1-1-2-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 238,
+      "cell_population": 749,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1344,
+      "part": "check",
+      "winning_cell": "0-5-0|2-0-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 78,
+      "cell_population": 100,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1345,
+      "part": "check",
+      "winning_cell": "0-4-0|1-2-0-2",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 5,
+      "cell_population": 41,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1346,
+      "part": "check",
+      "winning_cell": "1-3-1|1-1-2-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 539,
+      "cell_population": 784,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1347,
+      "part": "check",
+      "winning_cell": "1-2-0|1-2-1-1",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 36,
+      "cell_population": 425,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1348,
+      "part": "check",
+      "winning_cell": "2-3-0|1-1-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 99,
+      "cell_population": 259,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1349,
+      "part": "check",
+      "winning_cell": "1-3-1|2-1-2-0",
+      "previous_bonus_excludes_winner": true,
+      "cell_rank": null,
+      "cell_population": 0,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1350,
+      "part": "check",
+      "winning_cell": "3-0-1|2-1-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 30,
+      "cell_population": 48,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1351,
+      "part": "check",
+      "winning_cell": "0-3-0|2-2-1-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 465,
+      "cell_population": 660,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1352,
+      "part": "check",
+      "winning_cell": "2-3-0|2-2-1-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 231,
+      "cell_population": 528,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1353,
+      "part": "check",
+      "winning_cell": "1-2-0|1-4-0-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 61,
+      "cell_population": 126,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1354,
+      "part": "check",
+      "winning_cell": "2-1-0|0-4-1-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 33,
+      "cell_population": 210,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1355,
+      "part": "check",
+      "winning_cell": "0-3-1|2-1-2-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 774,
+      "cell_population": 924,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1356,
+      "part": "check",
+      "winning_cell": "1-3-0|2-0-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 407,
+      "cell_population": 520,
+      "models": {
+        "base": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1357,
+      "part": "check",
+      "winning_cell": "1-4-0|2-0-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 245,
+      "cell_population": 650,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": true,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1358,
+      "part": "check",
+      "winning_cell": "0-4-0|2-0-3-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 99,
+      "cell_population": 315,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": false,
+          "cell": false
+        }
+      }
+    },
+    {
+      "draw": 1359,
+      "part": "check",
+      "winning_cell": "1-1-3|2-2-1-0",
+      "previous_bonus_excludes_winner": false,
+      "cell_rank": 115,
+      "cell_population": 162,
+      "models": {
+        "base": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "random": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "cell": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "unseen": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "triple": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "coverage": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "satellite": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "geometry": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        },
+        "bonus": {
+          "flow": false,
+          "band": true,
+          "cell": false
+        }
+      }
+    }
+  ]
+}
