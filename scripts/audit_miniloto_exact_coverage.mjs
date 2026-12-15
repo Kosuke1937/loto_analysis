@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+const mask=a=>a.reduce((m,n)=>m|(1<<(n-1)),0);
+function pc(n){n-=(n>>>1)&0x55555555;n=(n&0x33333333)+((n>>>2)&0x33333333);return (((n+(n>>>4))&0x0f0f0f0f)*0x01010101)>>>24;}
+function audit(tickets){let tm=tickets.map(mask),c=[0,0,0,0,0,0];for(let a=1;a<=27;a++)for(let b=a+1;b<=28;b++)for(let d=b+1;d<=29;d++)for(let e=d+1;e<=30;e++)for(let f=e+1;f<=31;f++){let m=mask([a,b,d,e,f]),best=0;for(let t of tm)best=Math.max(best,pc(m&t));c[best]++;}return{counts:c,ge3:c[3]+c[4]+c[5],ge4:c[4]+c[5],eq5:c[5],total:c.reduce((x,y)=>x+y,0)};}
+const records=[];for(let part of ['dev','check']){let data=JSON.parse(fs.readFileSync(`research/miniloto-1409-${part}-predictions.json`));for(let r of data.records){let methods={base:r.base,random:r.random,...Object.fromEntries(Object.entries(r.variants).map(([k,v])=>[k,v.tickets]))};records.push({draw:r.draw,methods:Object.fromEntries(Object.entries(methods).map(([k,ts])=>[k,audit(ts)]))});}}
+let summary={};for(let r of records)for(let [k,x] of Object.entries(r.methods)){let o=summary[k]??={n:0,min3:Infinity,max3:0,min4:Infinity,max4:0,all5_10:true};o.n++;o.min3=Math.min(o.min3,x.ge3);o.max3=Math.max(o.max3,x.ge3);o.min4=Math.min(o.min4,x.ge4);o.max4=Math.max(o.max4,x.ge4);o.all5_10&&=x.eq5===10&&x.total===169911;}
+fs.writeFileSync('research/miniloto-exact-coverage-audit.json',JSON.stringify({model:'Uniform fair draw; exact enumeration 31 choose 5',theoretical_upper_ge4:1310,records,summary},null,2));console.log(JSON.stringify(summary,null,2));
