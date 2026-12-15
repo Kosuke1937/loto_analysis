@@ -1,0 +1,1011 @@
+{
+  "warning": "retrospective seed search; no prediction advantage established; development and test periods previously researched",
+  "rule": "first seed in 1..1000 yielding >=1 exact 5 match in 806..1199; selection uses development winners",
+  "number_of_seeds_tested": 30,
+  "seed": 30,
+  "development": {
+    "seed": 30,
+    "n": 394,
+    "ge3": 82,
+    "ge4": 1,
+    "eq5": 1,
+    "number": 1676,
+    "pair": 824,
+    "triple": 96,
+    "four_hits": [
+      {
+        "draw": 958,
+        "best": 5
+      }
+    ],
+    "hits": [
+      {
+        "draw": 958,
+        "winning_numbers": [
+          3,
+          10,
+          15,
+          17,
+          19
+        ],
+        "ticket": 9,
+        "all_tickets": [
+          [
+            9,
+            13,
+            22,
+            24,
+            27
+          ],
+          [
+            2,
+            22,
+            23,
+            30,
+            31
+          ],
+          [
+            4,
+            7,
+            25,
+            26,
+            30
+          ],
+          [
+            1,
+            5,
+            6,
+            13,
+            19
+          ],
+          [
+            14,
+            17,
+            21,
+            28,
+            30
+          ],
+          [
+            2,
+            4,
+            8,
+            13,
+            29
+          ],
+          [
+            1,
+            2,
+            7,
+            11,
+            20
+          ],
+          [
+            2,
+            3,
+            7,
+            14,
+            25
+          ],
+          [
+            3,
+            10,
+            15,
+            17,
+            19
+          ],
+          [
+            1,
+            20,
+            24,
+            25,
+            30
+          ]
+        ]
+      }
+    ]
+  },
+  "check_period": [
+    1200,
+    1415
+  ],
+  "check": {
+    "n": 216,
+    "ge3": 39,
+    "ge4": 1,
+    "eq5": 0,
+    "number": 908,
+    "pair": 426,
+    "triple": 46,
+    "four_hits": [
+      {
+        "draw": 1307,
+        "best": 4
+      }
+    ],
+    "hits": []
+  },
+  "trials": [
+    {
+      "seed": 1,
+      "n": 394,
+      "ge3": 76,
+      "ge4": 8,
+      "eq5": 0,
+      "number": 1665,
+      "pair": 784,
+      "triple": 105,
+      "four_hits": [
+        {
+          "draw": 844,
+          "best": 4
+        },
+        {
+          "draw": 858,
+          "best": 4
+        },
+        {
+          "draw": 874,
+          "best": 4
+        },
+        {
+          "draw": 877,
+          "best": 4
+        },
+        {
+          "draw": 1124,
+          "best": 4
+        },
+        {
+          "draw": 1162,
+          "best": 4
+        },
+        {
+          "draw": 1166,
+          "best": 4
+        },
+        {
+          "draw": 1174,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 2,
+      "n": 394,
+      "ge3": 72,
+      "ge4": 3,
+      "eq5": 0,
+      "number": 1681,
+      "pair": 797,
+      "triple": 91,
+      "four_hits": [
+        {
+          "draw": 978,
+          "best": 4
+        },
+        {
+          "draw": 1091,
+          "best": 4
+        },
+        {
+          "draw": 1155,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 3,
+      "n": 394,
+      "ge3": 80,
+      "ge4": 5,
+      "eq5": 0,
+      "number": 1659,
+      "pair": 828,
+      "triple": 99,
+      "four_hits": [
+        {
+          "draw": 986,
+          "best": 4
+        },
+        {
+          "draw": 1057,
+          "best": 4
+        },
+        {
+          "draw": 1115,
+          "best": 4
+        },
+        {
+          "draw": 1179,
+          "best": 4
+        },
+        {
+          "draw": 1195,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 4,
+      "n": 394,
+      "ge3": 62,
+      "ge4": 2,
+      "eq5": 0,
+      "number": 1674,
+      "pair": 774,
+      "triple": 72,
+      "four_hits": [
+        {
+          "draw": 831,
+          "best": 4
+        },
+        {
+          "draw": 1175,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 5,
+      "n": 394,
+      "ge3": 83,
+      "ge4": 3,
+      "eq5": 0,
+      "number": 1682,
+      "pair": 814,
+      "triple": 96,
+      "four_hits": [
+        {
+          "draw": 962,
+          "best": 4
+        },
+        {
+          "draw": 981,
+          "best": 4
+        },
+        {
+          "draw": 1031,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 6,
+      "n": 394,
+      "ge3": 90,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1671,
+      "pair": 838,
+      "triple": 105,
+      "four_hits": [
+        {
+          "draw": 857,
+          "best": 4
+        },
+        {
+          "draw": 1078,
+          "best": 4
+        },
+        {
+          "draw": 1101,
+          "best": 4
+        },
+        {
+          "draw": 1198,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 7,
+      "n": 394,
+      "ge3": 65,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1693,
+      "pair": 810,
+      "triple": 83,
+      "four_hits": [
+        {
+          "draw": 877,
+          "best": 4
+        },
+        {
+          "draw": 942,
+          "best": 4
+        },
+        {
+          "draw": 950,
+          "best": 4
+        },
+        {
+          "draw": 1182,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 8,
+      "n": 394,
+      "ge3": 68,
+      "ge4": 3,
+      "eq5": 0,
+      "number": 1642,
+      "pair": 784,
+      "triple": 85,
+      "four_hits": [
+        {
+          "draw": 814,
+          "best": 4
+        },
+        {
+          "draw": 1105,
+          "best": 4
+        },
+        {
+          "draw": 1170,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 9,
+      "n": 394,
+      "ge3": 86,
+      "ge4": 6,
+      "eq5": 0,
+      "number": 1642,
+      "pair": 823,
+      "triple": 107,
+      "four_hits": [
+        {
+          "draw": 866,
+          "best": 4
+        },
+        {
+          "draw": 954,
+          "best": 4
+        },
+        {
+          "draw": 1019,
+          "best": 4
+        },
+        {
+          "draw": 1071,
+          "best": 4
+        },
+        {
+          "draw": 1082,
+          "best": 4
+        },
+        {
+          "draw": 1166,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 10,
+      "n": 394,
+      "ge3": 77,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1649,
+      "pair": 818,
+      "triple": 98,
+      "four_hits": [
+        {
+          "draw": 821,
+          "best": 4
+        },
+        {
+          "draw": 843,
+          "best": 4
+        },
+        {
+          "draw": 886,
+          "best": 4
+        },
+        {
+          "draw": 1037,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 11,
+      "n": 394,
+      "ge3": 73,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1652,
+      "pair": 760,
+      "triple": 93,
+      "four_hits": [
+        {
+          "draw": 907,
+          "best": 4
+        },
+        {
+          "draw": 996,
+          "best": 4
+        },
+        {
+          "draw": 1170,
+          "best": 4
+        },
+        {
+          "draw": 1187,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 12,
+      "n": 394,
+      "ge3": 64,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1648,
+      "pair": 767,
+      "triple": 82,
+      "four_hits": [
+        {
+          "draw": 999,
+          "best": 4
+        },
+        {
+          "draw": 1003,
+          "best": 4
+        },
+        {
+          "draw": 1149,
+          "best": 4
+        },
+        {
+          "draw": 1167,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 13,
+      "n": 394,
+      "ge3": 77,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1667,
+      "pair": 792,
+      "triple": 92,
+      "four_hits": [
+        {
+          "draw": 896,
+          "best": 4
+        },
+        {
+          "draw": 927,
+          "best": 4
+        },
+        {
+          "draw": 973,
+          "best": 4
+        },
+        {
+          "draw": 1071,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 14,
+      "n": 394,
+      "ge3": 77,
+      "ge4": 2,
+      "eq5": 0,
+      "number": 1642,
+      "pair": 763,
+      "triple": 89,
+      "four_hits": [
+        {
+          "draw": 998,
+          "best": 4
+        },
+        {
+          "draw": 1027,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 15,
+      "n": 394,
+      "ge3": 82,
+      "ge4": 1,
+      "eq5": 0,
+      "number": 1677,
+      "pair": 836,
+      "triple": 91,
+      "four_hits": [
+        {
+          "draw": 955,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 16,
+      "n": 394,
+      "ge3": 67,
+      "ge4": 1,
+      "eq5": 0,
+      "number": 1664,
+      "pair": 764,
+      "triple": 76,
+      "four_hits": [
+        {
+          "draw": 1036,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 17,
+      "n": 394,
+      "ge3": 74,
+      "ge4": 1,
+      "eq5": 0,
+      "number": 1649,
+      "pair": 778,
+      "triple": 82,
+      "four_hits": [
+        {
+          "draw": 1032,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 18,
+      "n": 394,
+      "ge3": 62,
+      "ge4": 2,
+      "eq5": 0,
+      "number": 1673,
+      "pair": 756,
+      "triple": 71,
+      "four_hits": [
+        {
+          "draw": 956,
+          "best": 4
+        },
+        {
+          "draw": 1110,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 19,
+      "n": 394,
+      "ge3": 69,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1647,
+      "pair": 791,
+      "triple": 85,
+      "four_hits": [
+        {
+          "draw": 824,
+          "best": 4
+        },
+        {
+          "draw": 846,
+          "best": 4
+        },
+        {
+          "draw": 938,
+          "best": 4
+        },
+        {
+          "draw": 950,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 20,
+      "n": 394,
+      "ge3": 78,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1652,
+      "pair": 822,
+      "triple": 96,
+      "four_hits": [
+        {
+          "draw": 813,
+          "best": 4
+        },
+        {
+          "draw": 830,
+          "best": 4
+        },
+        {
+          "draw": 1057,
+          "best": 4
+        },
+        {
+          "draw": 1093,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 21,
+      "n": 394,
+      "ge3": 59,
+      "ge4": 3,
+      "eq5": 0,
+      "number": 1660,
+      "pair": 769,
+      "triple": 73,
+      "four_hits": [
+        {
+          "draw": 966,
+          "best": 4
+        },
+        {
+          "draw": 1083,
+          "best": 4
+        },
+        {
+          "draw": 1166,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 22,
+      "n": 394,
+      "ge3": 74,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1657,
+      "pair": 772,
+      "triple": 94,
+      "four_hits": [
+        {
+          "draw": 1025,
+          "best": 4
+        },
+        {
+          "draw": 1036,
+          "best": 4
+        },
+        {
+          "draw": 1177,
+          "best": 4
+        },
+        {
+          "draw": 1197,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 23,
+      "n": 394,
+      "ge3": 64,
+      "ge4": 1,
+      "eq5": 0,
+      "number": 1669,
+      "pair": 776,
+      "triple": 72,
+      "four_hits": [
+        {
+          "draw": 1020,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 24,
+      "n": 394,
+      "ge3": 74,
+      "ge4": 4,
+      "eq5": 0,
+      "number": 1699,
+      "pair": 815,
+      "triple": 95,
+      "four_hits": [
+        {
+          "draw": 810,
+          "best": 4
+        },
+        {
+          "draw": 1066,
+          "best": 4
+        },
+        {
+          "draw": 1072,
+          "best": 4
+        },
+        {
+          "draw": 1132,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 25,
+      "n": 394,
+      "ge3": 59,
+      "ge4": 5,
+      "eq5": 0,
+      "number": 1676,
+      "pair": 741,
+      "triple": 78,
+      "four_hits": [
+        {
+          "draw": 881,
+          "best": 4
+        },
+        {
+          "draw": 917,
+          "best": 4
+        },
+        {
+          "draw": 980,
+          "best": 4
+        },
+        {
+          "draw": 1063,
+          "best": 4
+        },
+        {
+          "draw": 1132,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 26,
+      "n": 394,
+      "ge3": 60,
+      "ge4": 2,
+      "eq5": 0,
+      "number": 1659,
+      "pair": 741,
+      "triple": 70,
+      "four_hits": [
+        {
+          "draw": 866,
+          "best": 4
+        },
+        {
+          "draw": 927,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 27,
+      "n": 394,
+      "ge3": 69,
+      "ge4": 3,
+      "eq5": 0,
+      "number": 1665,
+      "pair": 800,
+      "triple": 83,
+      "four_hits": [
+        {
+          "draw": 866,
+          "best": 4
+        },
+        {
+          "draw": 953,
+          "best": 4
+        },
+        {
+          "draw": 1025,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 28,
+      "n": 394,
+      "ge3": 79,
+      "ge4": 2,
+      "eq5": 0,
+      "number": 1682,
+      "pair": 805,
+      "triple": 93,
+      "four_hits": [
+        {
+          "draw": 822,
+          "best": 4
+        },
+        {
+          "draw": 885,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 29,
+      "n": 394,
+      "ge3": 70,
+      "ge4": 8,
+      "eq5": 0,
+      "number": 1673,
+      "pair": 800,
+      "triple": 96,
+      "four_hits": [
+        {
+          "draw": 857,
+          "best": 4
+        },
+        {
+          "draw": 950,
+          "best": 4
+        },
+        {
+          "draw": 979,
+          "best": 4
+        },
+        {
+          "draw": 1012,
+          "best": 4
+        },
+        {
+          "draw": 1098,
+          "best": 4
+        },
+        {
+          "draw": 1103,
+          "best": 4
+        },
+        {
+          "draw": 1113,
+          "best": 4
+        },
+        {
+          "draw": 1143,
+          "best": 4
+        }
+      ],
+      "hits": []
+    },
+    {
+      "seed": 30,
+      "n": 394,
+      "ge3": 82,
+      "ge4": 1,
+      "eq5": 1,
+      "number": 1676,
+      "pair": 824,
+      "triple": 96,
+      "four_hits": [
+        {
+          "draw": 958,
+          "best": 5
+        }
+      ],
+      "hits": [
+        {
+          "draw": 958,
+          "winning_numbers": [
+            3,
+            10,
+            15,
+            17,
+            19
+          ],
+          "ticket": 9,
+          "all_tickets": [
+            [
+              9,
+              13,
+              22,
+              24,
+              27
+            ],
+            [
+              2,
+              22,
+              23,
+              30,
+              31
+            ],
+            [
+              4,
+              7,
+              25,
+              26,
+              30
+            ],
+            [
+              1,
+              5,
+              6,
+              13,
+              19
+            ],
+            [
+              14,
+              17,
+              21,
+              28,
+              30
+            ],
+            [
+              2,
+              4,
+              8,
+              13,
+              29
+            ],
+            [
+              1,
+              2,
+              7,
+              11,
+              20
+            ],
+            [
+              2,
+              3,
+              7,
+              14,
+              25
+            ],
+            [
+              3,
+              10,
+              15,
+              17,
+              19
+            ],
+            [
+              1,
+              20,
+              24,
+              25,
+              30
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
