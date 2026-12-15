@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+const d=JSON.parse(fs.readFileSync('research/pair-cap2-last300-evaluation.json','utf8')).details;
+let r={n:0,pair_only4:[],random_only4:[],both4:[],neither4:0,pair_only3:0,random_only3:0};
+for(let x of d){let a=x.metrics.pairmodel.best,b=x.metrics.random.best;r.n++;if(a>=4&&b<4)r.pair_only4.push(x.draw);else if(a<4&&b>=4)r.random_only4.push(x.draw);else if(a>=4&&b>=4)r.both4.push(x.draw);else r.neither4++;r.pair_only3+=Number(a>=3&&b<3);r.random_only3+=Number(a<3&&b>=3);}
+let n=r.pair_only4.length+r.random_only4.length,k=Math.min(r.pair_only4.length,r.random_only4.length),sum=0;for(let i=0;i<=k;i++){let c=1;for(let j=1;j<=i;j++)c=c*(n-j+1)/j;sum+=c/2**n;}r.exploratory_two_sided_sign_test=Math.min(1,2*sum);r.warning='exploratory paired count; models and data previously searched, not an independent significance test';fs.writeFileSync('research/pair-cap2-paired-diagnostic.json',JSON.stringify(r,null,2));console.log(JSON.stringify(r,null,2));
