@@ -1,0 +1,2122 @@
+{
+  "model": "old committee cap2-3-4, no anti-support",
+  "warning": "previously explored historical period; hindsight selection and later model research",
+  "period": [
+    1117,
+    1416
+  ],
+  "summary": {
+    "n": 300,
+    "ge3": 71,
+    "ge4": 4,
+    "eq5": 1,
+    "number": 1219,
+    "pair": 645,
+    "triple": 97,
+    "hits": [
+      1395
+    ]
+  },
+  "detail": [
+    {
+      "draw": 1117,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1118,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1119,
+      "best": 1,
+      "number": 2,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1120,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1121,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1122,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1123,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1124,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1125,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1126,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1127,
+      "best": 3,
+      "number": 4,
+      "pair": 6,
+      "triple": 2
+    },
+    {
+      "draw": 1128,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1129,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1130,
+      "best": 2,
+      "number": 2,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1131,
+      "best": 2,
+      "number": 2,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1132,
+      "best": 3,
+      "number": 3,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1133,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1134,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1135,
+      "best": 3,
+      "number": 5,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1136,
+      "best": 3,
+      "number": 5,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1137,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1138,
+      "best": 3,
+      "number": 4,
+      "pair": 6,
+      "triple": 2
+    },
+    {
+      "draw": 1139,
+      "best": 1,
+      "number": 4,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1140,
+      "best": 1,
+      "number": 4,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1141,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1142,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1143,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1144,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1145,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1146,
+      "best": 3,
+      "number": 4,
+      "pair": 5,
+      "triple": 2
+    },
+    {
+      "draw": 1147,
+      "best": 2,
+      "number": 3,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1148,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1149,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1150,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1151,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1152,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1153,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1154,
+      "best": 2,
+      "number": 2,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1155,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1156,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1157,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1158,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1159,
+      "best": 2,
+      "number": 2,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1160,
+      "best": 3,
+      "number": 5,
+      "pair": 6,
+      "triple": 1
+    },
+    {
+      "draw": 1161,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1162,
+      "best": 4,
+      "number": 5,
+      "pair": 6,
+      "triple": 4
+    },
+    {
+      "draw": 1163,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1164,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1165,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1166,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1167,
+      "best": 3,
+      "number": 5,
+      "pair": 5,
+      "triple": 1
+    },
+    {
+      "draw": 1168,
+      "best": 2,
+      "number": 3,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1169,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1170,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1171,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1172,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1173,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1174,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1175,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1176,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1177,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1178,
+      "best": 1,
+      "number": 4,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1179,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1180,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1181,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1182,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1183,
+      "best": 3,
+      "number": 5,
+      "pair": 5,
+      "triple": 1
+    },
+    {
+      "draw": 1184,
+      "best": 2,
+      "number": 4,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1185,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1186,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1187,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1188,
+      "best": 3,
+      "number": 5,
+      "pair": 5,
+      "triple": 1
+    },
+    {
+      "draw": 1189,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1190,
+      "best": 3,
+      "number": 5,
+      "pair": 6,
+      "triple": 2
+    },
+    {
+      "draw": 1191,
+      "best": 2,
+      "number": 3,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1192,
+      "best": 1,
+      "number": 4,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1193,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1194,
+      "best": 3,
+      "number": 5,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1195,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1196,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1197,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1198,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1199,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1200,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1201,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1202,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1203,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1204,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1205,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1206,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1207,
+      "best": 1,
+      "number": 5,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1208,
+      "best": 2,
+      "number": 4,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1209,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1210,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1211,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1212,
+      "best": 3,
+      "number": 5,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1213,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1214,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1215,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1216,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1217,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1218,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1219,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1220,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1221,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1222,
+      "best": 3,
+      "number": 5,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1223,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1224,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1225,
+      "best": 1,
+      "number": 4,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1226,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1227,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1228,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1229,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1230,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1231,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1232,
+      "best": 2,
+      "number": 3,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1233,
+      "best": 1,
+      "number": 5,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1234,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1235,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1236,
+      "best": 4,
+      "number": 5,
+      "pair": 7,
+      "triple": 4
+    },
+    {
+      "draw": 1237,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1238,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1239,
+      "best": 2,
+      "number": 3,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1240,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1241,
+      "best": 3,
+      "number": 5,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1242,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1243,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1244,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1245,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1246,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1247,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1248,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1249,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1250,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1251,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1252,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1253,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1254,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1255,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1256,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1257,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1258,
+      "best": 2,
+      "number": 5,
+      "pair": 4,
+      "triple": 0
+    },
+    {
+      "draw": 1259,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1260,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1261,
+      "best": 3,
+      "number": 5,
+      "pair": 5,
+      "triple": 1
+    },
+    {
+      "draw": 1262,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1263,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1264,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1265,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1266,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1267,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1268,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1269,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1270,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1271,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1272,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1273,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1274,
+      "best": 2,
+      "number": 2,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1275,
+      "best": 1,
+      "number": 2,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1276,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1277,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1278,
+      "best": 2,
+      "number": 4,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1279,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1280,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1281,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1282,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1283,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1284,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1285,
+      "best": 3,
+      "number": 5,
+      "pair": 5,
+      "triple": 1
+    },
+    {
+      "draw": 1286,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1287,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1288,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1289,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1290,
+      "best": 3,
+      "number": 5,
+      "pair": 7,
+      "triple": 1
+    },
+    {
+      "draw": 1291,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1292,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1293,
+      "best": 1,
+      "number": 5,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1294,
+      "best": 3,
+      "number": 5,
+      "pair": 5,
+      "triple": 2
+    },
+    {
+      "draw": 1295,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1296,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1297,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1298,
+      "best": 3,
+      "number": 5,
+      "pair": 6,
+      "triple": 2
+    },
+    {
+      "draw": 1299,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1300,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1301,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1302,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1303,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1304,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1305,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1306,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1307,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1308,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1309,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1310,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1311,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1312,
+      "best": 3,
+      "number": 5,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1313,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1314,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1315,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1316,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1317,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1318,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1319,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1320,
+      "best": 2,
+      "number": 4,
+      "pair": 4,
+      "triple": 0
+    },
+    {
+      "draw": 1321,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1322,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1323,
+      "best": 1,
+      "number": 4,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1324,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1325,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1326,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1327,
+      "best": 3,
+      "number": 5,
+      "pair": 5,
+      "triple": 2
+    },
+    {
+      "draw": 1328,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1329,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1330,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1331,
+      "best": 2,
+      "number": 4,
+      "pair": 4,
+      "triple": 0
+    },
+    {
+      "draw": 1332,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1333,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1334,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1335,
+      "best": 1,
+      "number": 2,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1336,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1337,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1338,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1339,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1340,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1341,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1342,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1343,
+      "best": 2,
+      "number": 3,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1344,
+      "best": 3,
+      "number": 5,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1345,
+      "best": 3,
+      "number": 3,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1346,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1347,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1348,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1349,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1350,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1351,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1352,
+      "best": 1,
+      "number": 2,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1353,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1354,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1355,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1356,
+      "best": 4,
+      "number": 4,
+      "pair": 6,
+      "triple": 4
+    },
+    {
+      "draw": 1357,
+      "best": 2,
+      "number": 4,
+      "pair": 4,
+      "triple": 0
+    },
+    {
+      "draw": 1358,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1359,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1360,
+      "best": 2,
+      "number": 5,
+      "pair": 4,
+      "triple": 0
+    },
+    {
+      "draw": 1361,
+      "best": 2,
+      "number": 5,
+      "pair": 4,
+      "triple": 0
+    },
+    {
+      "draw": 1362,
+      "best": 1,
+      "number": 2,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1363,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1364,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1365,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1366,
+      "best": 3,
+      "number": 5,
+      "pair": 5,
+      "triple": 1
+    },
+    {
+      "draw": 1367,
+      "best": 3,
+      "number": 5,
+      "pair": 6,
+      "triple": 2
+    },
+    {
+      "draw": 1368,
+      "best": 2,
+      "number": 3,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1369,
+      "best": 3,
+      "number": 4,
+      "pair": 5,
+      "triple": 1
+    },
+    {
+      "draw": 1370,
+      "best": 2,
+      "number": 5,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1371,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1372,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1373,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1374,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1375,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1376,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1377,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1378,
+      "best": 2,
+      "number": 5,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1379,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1380,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1381,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1382,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1383,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1384,
+      "best": 1,
+      "number": 3,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1385,
+      "best": 2,
+      "number": 5,
+      "pair": 4,
+      "triple": 0
+    },
+    {
+      "draw": 1386,
+      "best": 3,
+      "number": 4,
+      "pair": 6,
+      "triple": 1
+    },
+    {
+      "draw": 1387,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1388,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1389,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1390,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1391,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1392,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1393,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1394,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1395,
+      "best": 5,
+      "number": 5,
+      "pair": 10,
+      "triple": 10
+    },
+    {
+      "draw": 1396,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1397,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1398,
+      "best": 2,
+      "number": 3,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1399,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1400,
+      "best": 1,
+      "number": 2,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1401,
+      "best": 3,
+      "number": 3,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1402,
+      "best": 2,
+      "number": 5,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1403,
+      "best": 1,
+      "number": 2,
+      "pair": 0,
+      "triple": 0
+    },
+    {
+      "draw": 1404,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1405,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1406,
+      "best": 3,
+      "number": 4,
+      "pair": 3,
+      "triple": 1
+    },
+    {
+      "draw": 1407,
+      "best": 2,
+      "number": 2,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1408,
+      "best": 2,
+      "number": 4,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1409,
+      "best": 3,
+      "number": 4,
+      "pair": 6,
+      "triple": 1
+    },
+    {
+      "draw": 1410,
+      "best": 2,
+      "number": 3,
+      "pair": 3,
+      "triple": 0
+    },
+    {
+      "draw": 1411,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1412,
+      "best": 2,
+      "number": 3,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1413,
+      "best": 3,
+      "number": 4,
+      "pair": 4,
+      "triple": 1
+    },
+    {
+      "draw": 1414,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    },
+    {
+      "draw": 1415,
+      "best": 2,
+      "number": 4,
+      "pair": 2,
+      "triple": 0
+    },
+    {
+      "draw": 1416,
+      "best": 2,
+      "number": 4,
+      "pair": 1,
+      "triple": 0
+    }
+  ]
+}
