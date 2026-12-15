@@ -1,0 +1,149 @@
+{
+  "target": 1417,
+  "history_end": 1416,
+  "generated_utc": "2026-12-15T07:15:36.836Z",
+  "status": "experimental combined candidate; not an adopted model or purchased record",
+  "requested_allocation": {
+    "base": 6,
+    "gap": 2,
+    "mlp": 2
+  },
+  "actual_counts": {
+    "base": 6,
+    "gap": 2,
+    "mlp": 2
+  },
+  "filled_from_other_sources": 0,
+  "full_reset_to_base": false,
+  "tickets": [
+    {
+      "source": "base",
+      "numbers": [
+        3,
+        4,
+        16,
+        27,
+        31
+      ]
+    },
+    {
+      "source": "base",
+      "numbers": [
+        2,
+        10,
+        11,
+        22,
+        31
+      ]
+    },
+    {
+      "source": "base",
+      "numbers": [
+        1,
+        12,
+        16,
+        17,
+        22
+      ]
+    },
+    {
+      "source": "base",
+      "numbers": [
+        7,
+        9,
+        11,
+        14,
+        30
+      ]
+    },
+    {
+      "source": "base",
+      "numbers": [
+        13,
+        15,
+        16,
+        26,
+        29
+      ]
+    },
+    {
+      "source": "base",
+      "numbers": [
+        1,
+        9,
+        11,
+        22,
+        29
+      ]
+    },
+    {
+      "source": "gap",
+      "numbers": [
+        1,
+        4,
+        8,
+        18,
+        29
+      ]
+    },
+    {
+      "source": "gap",
+      "numbers": [
+        8,
+        12,
+        16,
+        23,
+        30
+      ]
+    },
+    {
+      "source": "mlp",
+      "numbers": [
+        1,
+        17,
+        20,
+        27,
+        31
+      ]
+    },
+    {
+      "source": "mlp",
+      "numbers": [
+        3,
+        4,
+        10,
+        11,
+        17
+      ]
+    }
+  ],
+  "diagnostics": {
+    "union": 24,
+    "max_number": 4,
+    "max_pair": 2,
+    "max_triple": 1,
+    "consecutive_three": 0,
+    "flow": {
+      "A": {
+        "covered": 4,
+        "total": 5
+      },
+      "B": {
+        "covered": 6,
+        "total": 7
+      },
+      "C": {
+        "covered": 5,
+        "total": 6
+      },
+      "D": {
+        "covered": 3,
+        "total": 6
+      },
+      "O": {
+        "covered": 6,
+        "total": 7
+      }
+    }
+  }
+}

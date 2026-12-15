@@ -1,0 +1,8093 @@
+{
+  "note": "exploratory previously studied 1200–1415; quotas fixed before observing this computation; incomplete merges excluded only from matched-subset comparisons",
+  "models": {
+    "nn6_gap4": {
+      "n": 201,
+      "nn6_gap4": {
+        "ge3": 38,
+        "ge4": 3,
+        "eq5": 0,
+        "number": 781,
+        "pair": 406,
+        "triple": 54
+      },
+      "nn": {
+        "ge3": 40,
+        "ge4": 2,
+        "eq5": 0,
+        "number": 652,
+        "pair": 408,
+        "triple": 53
+      },
+      "gap": {
+        "ge3": 31,
+        "ge4": 4,
+        "eq5": 0,
+        "number": 707,
+        "pair": 351,
+        "triple": 50
+      },
+      "random": {
+        "ge3": 42,
+        "ge4": 1,
+        "eq5": 0,
+        "number": 844,
+        "pair": 407,
+        "triple": 49
+      }
+    },
+    "nn5_gap5": {
+      "n": 148,
+      "nn5_gap5": {
+        "ge3": 26,
+        "ge4": 1,
+        "eq5": 0,
+        "number": 571,
+        "pair": 289,
+        "triple": 35
+      },
+      "nn": {
+        "ge3": 30,
+        "ge4": 2,
+        "eq5": 0,
+        "number": 481,
+        "pair": 301,
+        "triple": 42
+      },
+      "gap": {
+        "ge3": 22,
+        "ge4": 0,
+        "eq5": 0,
+        "number": 511,
+        "pair": 243,
+        "triple": 26
+      },
+      "random": {
+        "ge3": 32,
+        "ge4": 1,
+        "eq5": 0,
+        "number": 617,
+        "pair": 298,
+        "triple": 38
+      }
+    },
+    "gap6_nn4": {
+      "n": 124,
+      "gap6_nn4": {
+        "ge3": 25,
+        "ge4": 1,
+        "eq5": 0,
+        "number": 470,
+        "pair": 246,
+        "triple": 29
+      },
+      "nn": {
+        "ge3": 24,
+        "ge4": 2,
+        "eq5": 0,
+        "number": 402,
+        "pair": 257,
+        "triple": 34
+      },
+      "gap": {
+        "ge3": 18,
+        "ge4": 1,
+        "eq5": 0,
+        "number": 413,
+        "pair": 213,
+        "triple": 26
+      },
+      "random": {
+        "ge3": 26,
+        "ge4": 1,
+        "eq5": 0,
+        "number": 514,
+        "pair": 244,
+        "triple": 32
+      }
+    }
+  },
+  "rows": [
+    {
+      "draw": 1200,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1201,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1202,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1203,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1204,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1205,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1206,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1207,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1208,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1209,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1210,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1211,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1212,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 5,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1213,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1214,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1215,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1216,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1217,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1218,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1219,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1220,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1221,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1222,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1223,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1224,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1225,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1226,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1227,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1228,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1229,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1230,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1231,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1232,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1233,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1234,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1235,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 0,
+          "number": 0,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1236,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1237,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1238,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1239,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1240,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1241,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1242,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1243,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1244,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1245,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 4,
+          "number": 4,
+          "pair": 6,
+          "triple": 4
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1246,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1247,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 5,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1248,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1249,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1250,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1251,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 4,
+          "number": 5,
+          "pair": 6,
+          "triple": 4
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1252,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 7,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1253,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1254,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1255,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 6,
+          "triple": 2
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1256,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1257,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 5,
+          "pair": 7,
+          "triple": 3
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 2
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1258,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1259,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1260,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1261,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1262,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1263,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 4,
+          "number": 5,
+          "pair": 6,
+          "triple": 4
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1264,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 2
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1265,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1266,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1267,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1268,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1269,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1270,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 2
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 2
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1271,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1272,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1273,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1274,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1275,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1276,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1277,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1278,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 5,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1279,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1280,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1281,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1282,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1283,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1284,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1285,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1286,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1287,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1288,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 5,
+          "pair": 5,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1289,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1290,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1291,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 6,
+          "triple": 2
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1292,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1293,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1294,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1295,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1296,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 6,
+          "triple": 2
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1297,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1298,
+      "models": {
+        "nn": {
+          "best": 4,
+          "number": 5,
+          "pair": 8,
+          "triple": 5
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1299,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1300,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1301,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1302,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1303,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1304,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1305,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1306,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1307,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1308,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1309,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1310,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1311,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1312,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1313,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1314,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1315,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1316,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 6,
+          "triple": 3
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1317,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1318,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1319,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1320,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1321,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 2
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1322,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1323,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1324,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 2
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 2
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 2
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 2
+        }
+      }
+    },
+    {
+      "draw": 1325,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1326,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1327,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1328,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1329,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 4,
+          "number": 5,
+          "pair": 8,
+          "triple": 5
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 4,
+          "number": 4,
+          "pair": 6,
+          "triple": 4
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1330,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1331,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1332,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1333,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1334,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 5,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1335,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1336,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1337,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1338,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1339,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 7,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1340,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1341,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1342,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1343,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1344,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1345,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1346,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1347,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1348,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1349,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1350,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1351,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1352,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1353,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1354,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1355,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1356,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1357,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1358,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1359,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1360,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1361,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1362,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1363,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1364,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1365,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 0,
+          "number": 0,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1366,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1367,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1368,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1369,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1370,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1371,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1372,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1373,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1374,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1375,
+      "models": {
+        "nn": {
+          "best": 4,
+          "number": 5,
+          "pair": 9,
+          "triple": 5
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 4,
+          "number": 5,
+          "pair": 9,
+          "triple": 5
+        },
+        "nn5_gap5": {
+          "best": 4,
+          "number": 5,
+          "pair": 9,
+          "triple": 5
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1376,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 2
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1377,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 6,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1378,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1379,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1380,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1381,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1382,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1383,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1384,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1385,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1386,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 7,
+          "triple": 3
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 3
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 6,
+          "triple": 3
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1387,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1388,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1389,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1390,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1391,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1392,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1393,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1394,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1395,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1396,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1397,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1398,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1399,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1400,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1401,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1402,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 5,
+          "pair": 8,
+          "triple": 2
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 3,
+          "number": 5,
+          "pair": 7,
+          "triple": 2
+        },
+        "nn5_gap5": {
+          "best": 3,
+          "number": 5,
+          "pair": 7,
+          "triple": 2
+        },
+        "gap6_nn4": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1403,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1404,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1405,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1406,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1407,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 4,
+          "number": 4,
+          "pair": 6,
+          "triple": 4
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 4,
+          "number": 4,
+          "pair": 6,
+          "triple": 4
+        },
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 4,
+          "number": 4,
+          "pair": 6,
+          "triple": 4
+        }
+      }
+    },
+    {
+      "draw": 1408,
+      "models": {
+        "nn": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "number": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 8,
+          "triple": 3
+        },
+        "nn6_gap4": {
+          "best": 1,
+          "number": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 1,
+          "number": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1409,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "number": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1410,
+      "models": {
+        "nn": {
+          "best": 3,
+          "number": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1411,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "number": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1412,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "number": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap6_nn4": null
+      }
+    },
+    {
+      "draw": 1413,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": null,
+        "nn5_gap5": null,
+        "gap6_nn4": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1414,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 5,
+          "pair": 5,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1415,
+      "models": {
+        "nn": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "number": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn6_gap4": {
+          "best": 2,
+          "number": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn5_gap5": {
+          "best": 2,
+          "number": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap6_nn4": {
+          "best": 2,
+          "number": 3,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    }
+  ]
+}
