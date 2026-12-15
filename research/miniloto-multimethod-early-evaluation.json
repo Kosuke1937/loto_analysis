@@ -1,0 +1,9210 @@
+{
+  "start": 806,
+  "end": 999,
+  "sums": {
+    "random": {
+      "n": 194,
+      "number": 834,
+      "pair": 394,
+      "triple": 48,
+      "ge3": 41,
+      "ge4": 1,
+      "eq5": 0,
+      "exact_draws": [],
+      "gain4": 0,
+      "loss4": 0
+    },
+    "hot30": {
+      "n": 194,
+      "number": 658,
+      "pair": 376,
+      "triple": 51,
+      "ge3": 37,
+      "ge4": 2,
+      "eq5": 0,
+      "exact_draws": [],
+      "gain4": 2,
+      "loss4": 1
+    },
+    "cold30": {
+      "n": 194,
+      "number": 634,
+      "pair": 363,
+      "triple": 46,
+      "ge3": 32,
+      "ge4": 3,
+      "eq5": 0,
+      "exact_draws": [],
+      "gain4": 3,
+      "loss4": 1
+    },
+    "hot300": {
+      "n": 194,
+      "number": 621,
+      "pair": 328,
+      "triple": 35,
+      "ge3": 29,
+      "ge4": 1,
+      "eq5": 0,
+      "exact_draws": [],
+      "gain4": 1,
+      "loss4": 1
+    },
+    "cold300": {
+      "n": 194,
+      "number": 630,
+      "pair": 320,
+      "triple": 35,
+      "ge3": 29,
+      "ge4": 1,
+      "eq5": 0,
+      "exact_draws": [],
+      "gain4": 1,
+      "loss4": 1
+    },
+    "gap300": {
+      "n": 194,
+      "number": 708,
+      "pair": 338,
+      "triple": 38,
+      "ge3": 28,
+      "ge4": 2,
+      "eq5": 0,
+      "exact_draws": [],
+      "gain4": 2,
+      "loss4": 1
+    },
+    "adjacent": {
+      "n": 194,
+      "number": 665,
+      "pair": 345,
+      "triple": 38,
+      "ge3": 32,
+      "ge4": 1,
+      "eq5": 0,
+      "exact_draws": [],
+      "gain4": 1,
+      "loss4": 1
+    }
+  },
+  "details": [
+    {
+      "draw": 806,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 807,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 808,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 809,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 810,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 7,
+          "triple": 4,
+          "best": 4
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 811,
+      "metrics": {
+        "random": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 812,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 813,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 814,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 815,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 816,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 817,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 7,
+          "triple": 2,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 818,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 819,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 820,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 821,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 822,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 823,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 824,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 0,
+          "pair": 0,
+          "triple": 0,
+          "best": 0
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 825,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 826,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 827,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 828,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 829,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 830,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 831,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 6,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 832,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 833,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 834,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 835,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 0,
+          "pair": 0,
+          "triple": 0,
+          "best": 0
+        }
+      }
+    },
+    {
+      "draw": 836,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 837,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 838,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 839,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 840,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "cold300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 841,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 842,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 843,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 844,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 845,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 846,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 847,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 848,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 849,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 850,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 851,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 852,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 853,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 7,
+          "triple": 4,
+          "best": 4
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "cold300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 854,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 855,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 8,
+          "triple": 3,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 856,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 857,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 858,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 859,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 860,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 861,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 0,
+          "pair": 0,
+          "triple": 0,
+          "best": 0
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 862,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 863,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 864,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 865,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 866,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 867,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 868,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 869,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 870,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 871,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 872,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 873,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 874,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 875,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 876,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 877,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 878,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 879,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 880,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 0,
+          "pair": 0,
+          "triple": 0,
+          "best": 0
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 7,
+          "triple": 4,
+          "best": 4
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 881,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 882,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 883,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 884,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 885,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 886,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 887,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 888,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 889,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 890,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 891,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 892,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 893,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 894,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 895,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 896,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 897,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 898,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 899,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 900,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 901,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 902,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 903,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 904,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 905,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 906,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 907,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 908,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 909,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 910,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 911,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 912,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 913,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 6,
+          "triple": 4,
+          "best": 4
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 914,
+      "metrics": {
+        "random": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 915,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 916,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 917,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 918,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 0,
+          "pair": 0,
+          "triple": 0,
+          "best": 0
+        }
+      }
+    },
+    {
+      "draw": 919,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 920,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 921,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 922,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 9,
+          "triple": 6,
+          "best": 4
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 923,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 8,
+          "triple": 3,
+          "best": 3
+        },
+        "cold30": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 924,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 0,
+          "pair": 0,
+          "triple": 0,
+          "best": 0
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 925,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 926,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 927,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 928,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 929,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 930,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 931,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 932,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 933,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 934,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 935,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 0,
+          "pair": 0,
+          "triple": 0,
+          "best": 0
+        }
+      }
+    },
+    {
+      "draw": 936,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 937,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 938,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 939,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 940,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 941,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 942,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 6,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 943,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 944,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 945,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 946,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 947,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 948,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 949,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 950,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 951,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 952,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 10,
+          "triple": 6,
+          "best": 4
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 953,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 954,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 955,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 956,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 957,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 7,
+          "triple": 4,
+          "best": 4
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 958,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 959,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 6,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 960,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 961,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 962,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 963,
+      "metrics": {
+        "random": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 964,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 965,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 966,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 967,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 6,
+          "triple": 4,
+          "best": 4
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 968,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 6,
+          "triple": 4,
+          "best": 4
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 969,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 970,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 7,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 971,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 972,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 973,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 974,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 5,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 975,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 976,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 977,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 978,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 5,
+          "pair": 8,
+          "triple": 5,
+          "best": 4
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 979,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 980,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 5,
+          "pair": 7,
+          "triple": 2,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 981,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 7,
+          "triple": 4,
+          "best": 4
+        }
+      }
+    },
+    {
+      "draw": 982,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 983,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 984,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 985,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 986,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 987,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 5,
+          "triple": 2,
+          "best": 3
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 988,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 989,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 990,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 1,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 991,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 992,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 993,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 994,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 6,
+          "triple": 2,
+          "best": 3
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 5,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 995,
+      "metrics": {
+        "random": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "hot300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "adjacent": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 996,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        }
+      }
+    },
+    {
+      "draw": 997,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 3,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 3,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        }
+      }
+    },
+    {
+      "draw": 998,
+      "metrics": {
+        "random": {
+          "number": 5,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot30": {
+          "number": 5,
+          "pair": 5,
+          "triple": 1,
+          "best": 3
+        },
+        "cold30": {
+          "number": 2,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "hot300": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    },
+    {
+      "draw": 999,
+      "metrics": {
+        "random": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "hot30": {
+          "number": 3,
+          "pair": 1,
+          "triple": 0,
+          "best": 2
+        },
+        "cold30": {
+          "number": 4,
+          "pair": 4,
+          "triple": 1,
+          "best": 3
+        },
+        "hot300": {
+          "number": 2,
+          "pair": 0,
+          "triple": 0,
+          "best": 1
+        },
+        "cold300": {
+          "number": 4,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "gap300": {
+          "number": 3,
+          "pair": 2,
+          "triple": 0,
+          "best": 2
+        },
+        "adjacent": {
+          "number": 4,
+          "pair": 3,
+          "triple": 0,
+          "best": 2
+        }
+      }
+    }
+  ]
+}
