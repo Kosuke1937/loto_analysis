@@ -1,0 +1,147 @@
+{
+  "period": [
+    1117,
+    1416
+  ],
+  "warning": "exploratory after prior analyses, overlapping groups, outcomes used retrospectively. No independent model selection.",
+  "groups": {
+    "sum_ge80": {
+      "n": 161,
+      "committee": {
+        "ge3": 34,
+        "ge4": 1,
+        "eq5": 0
+      },
+      "pair": {
+        "ge3": 28,
+        "ge4": 3,
+        "eq5": 0
+      },
+      "nn": {
+        "ge3": 29,
+        "ge4": 1,
+        "eq5": 0
+      },
+      "random": {
+        "ge3": 33,
+        "ge4": 1,
+        "eq5": 0
+      }
+    },
+    "sum_ge100": {
+      "n": 53,
+      "committee": {
+        "ge3": 10,
+        "ge4": 0,
+        "eq5": 0
+      },
+      "pair": {
+        "ge3": 14,
+        "ge4": 1,
+        "eq5": 0
+      },
+      "nn": {
+        "ge3": 10,
+        "ge4": 1,
+        "eq5": 0
+      },
+      "random": {
+        "ge3": 8,
+        "ge4": 0,
+        "eq5": 0
+      }
+    },
+    "previous_overlap1plus": {
+      "n": 197,
+      "committee": {
+        "ge3": 51,
+        "ge4": 2,
+        "eq5": 0
+      },
+      "pair": {
+        "ge3": 41,
+        "ge4": 2,
+        "eq5": 0
+      },
+      "nn": {
+        "ge3": 37,
+        "ge4": 2,
+        "eq5": 0
+      },
+      "random": {
+        "ge3": 43,
+        "ge4": 1,
+        "eq5": 0
+      }
+    },
+    "sum_lt100": {
+      "n": 247,
+      "committee": {
+        "ge3": 61,
+        "ge4": 4,
+        "eq5": 1
+      },
+      "pair": {
+        "ge3": 47,
+        "ge4": 4,
+        "eq5": 0
+      },
+      "nn": {
+        "ge3": 48,
+        "ge4": 1,
+        "eq5": 0
+      },
+      "random": {
+        "ge3": 55,
+        "ge4": 1,
+        "eq5": 0
+      }
+    },
+    "sum_lt80": {
+      "n": 139,
+      "committee": {
+        "ge3": 37,
+        "ge4": 3,
+        "eq5": 1
+      },
+      "pair": {
+        "ge3": 33,
+        "ge4": 2,
+        "eq5": 0
+      },
+      "nn": {
+        "ge3": 29,
+        "ge4": 1,
+        "eq5": 0
+      },
+      "random": {
+        "ge3": 30,
+        "ge4": 0,
+        "eq5": 0
+      }
+    },
+    "previous_overlap0": {
+      "n": 103,
+      "committee": {
+        "ge3": 20,
+        "ge4": 2,
+        "eq5": 1
+      },
+      "pair": {
+        "ge3": 20,
+        "ge4": 3,
+        "eq5": 0
+      },
+      "nn": {
+        "ge3": 21,
+        "ge4": 0,
+        "eq5": 0
+      },
+      "random": {
+        "ge3": 20,
+        "ge4": 0,
+        "eq5": 0
+      }
+    }
+  }
+}
