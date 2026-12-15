@@ -1,0 +1,6 @@
+import fs from 'node:fs';import {loadHistory} from './replay_miniloto_1409.mjs';
+// Exploratory scan, NOT an independently fixed model. 10 disjoint tickets per draw.
+const h=new Map(loadHistory().map(r=>[r[0],r.slice(2,7)]));h.set(1416,[11,13,17,25,26]);
+const mask=a=>a.reduce((v,n)=>v|(1<<(n-1)),0), bit=n=>{n-=(n>>>1)&0x55555555;n=(n&0x33333333)+((n>>>2)&0x33333333);return (((n+(n>>>4))&0x0f0f0f0f)*0x01010101)>>>24};
+function run(seed,lo,hi,full=false){let z={n:0,ge3:0,ge4:0,eq5:0,hits:[]};for(let t=lo;t<=hi;t++){let s=(Math.imul(t,2654435761)^seed)>>>0;const rnd=n=>{s^=s<<13;s^=s>>>17;s^=s<<5;s>>>=0;return Math.floor(s/4294967296*n)};let arr=[],w=h.get(t),wm=mask(w);if(!w)throw Error('missing history');while(arr.length<10){let p=Array.from({length:31},(_,i)=>i+1);for(let j=0;j<5;j++){let k=j+rnd(31-j);[p[j],p[k]]=[p[k],p[j]]}let a=p.slice(0,5),m=mask(a);if(arr.every(v=>bit(v&m)<=2))arr.push(m);}let best=Math.max(...arr.map(m=>bit(m&wm)));z.n++;z.ge3+=+(best>=3);z.ge4+=+(best>=4);z.eq5+=+(best===5);if(best===5)z.hits.push({draw:t,numbers:w,ticket:arr.indexOf(wm)+1});}return z;}
+console.log(JSON.stringify({seed:1101,selection:run(1101,1117,1416),comparison:run(1101,817,1116)}));
