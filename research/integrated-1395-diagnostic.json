@@ -1,0 +1,43 @@
+{
+  "draw": 1395,
+  "history_end": 1394,
+  "prior_joint_count": 0,
+  "joint_z": -1.0271272974840422,
+  "raw_score": 4.24680683084899,
+  "mixed_score": 4.0927377362263835,
+  "raw_competition_rank": 127,
+  "mixed_competition_rank": 138,
+  "note": "rank diagnostics post-result; final ticket selection also uses diversity constraints",
+  "base_greedy": {
+    "cap": 4,
+    "earlier_selected": 6,
+    "blocked_numbers": [],
+    "blocked_pairs": [],
+    "blocked_triples": []
+  },
+  "integrated_greedy": {
+    "cap": 4,
+    "earlier_selected": 7,
+    "blocked_numbers": [
+      27,
+      31
+    ],
+    "blocked_pairs": [
+      [
+        25,
+        27
+      ],
+      [
+        27,
+        31
+      ]
+    ],
+    "blocked_triples": [
+      [
+        25,
+        27,
+        31
+      ]
+    ]
+  }
+}
