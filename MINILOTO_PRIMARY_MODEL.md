@@ -82,3 +82,9 @@
 - `miniloto-records.html`：第1407回・第1409回の購入10口と当選記録
 - `miniloto-development.html`：Flow×Band、Cell内Assembly、Tail/Rareの開発履歴
 - `MINILOTO_PREDICTION_TEMPLATE.md`：後日制定された参考テンプレート（元の第1407・1409回の厳密な生成処理とは区別）
+
+## Codex再現・引き継ぎ（2026-12-15）
+
+- [Codex引き継ぎ仕様](docs/miniloto-codex-handoff.md)：優先モデル、既知の成功・失敗、研究課題、検証ルール。
+- [固定再構成コード](scripts/replay_miniloto_1409.mjs)：`node scripts/replay_miniloto_1409.mjs --self-test` で第1416回の保存済み10口との順序一致を確認する。生成関数はGitHub履歴で10/10一致を確認済み。第1416回は抽せん後の照合であり、元の第1409回Cell選択関数の完全復元ではない。
+- この再構成は第1416回でF-D網羅3/7となり現行テンプレートの50%目安を満たさない。再現コードを無断変更せず、改善は別枝で検証する。
