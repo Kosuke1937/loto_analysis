@@ -1,0 +1,288 @@
+{
+  "protocol": "retrospective search of seeds over 1000-1199, first seed with 5-match; fixed method copies 10 unique previous winning combinations selected by deterministic PRNG; selection never includes target or future",
+  "warning": "development seed chosen after seeing results; periods historically analyzed; no independent prospective verification",
+  "trials": 24,
+  "found": {
+    "seed": 24,
+    "dev": {
+      "n": 200,
+      "ge3": 36,
+      "ge4": 4,
+      "eq5": 1,
+      "exact": [
+        {
+          "draw": 1045,
+          "numbers": [
+            3,
+            5,
+            7,
+            10,
+            18
+          ],
+          "ticket": 4
+        }
+      ]
+    },
+    "test": {
+      "n": 216,
+      "ge3": 43,
+      "ge4": 1,
+      "eq5": 0,
+      "exact": []
+    }
+  },
+  "history": [
+    {
+      "seed": 1,
+      "dev": {
+        "n": 200,
+        "ge3": 37,
+        "ge4": 1,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 2,
+      "dev": {
+        "n": 200,
+        "ge3": 43,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 3,
+      "dev": {
+        "n": 200,
+        "ge3": 36,
+        "ge4": 1,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 4,
+      "dev": {
+        "n": 200,
+        "ge3": 36,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 5,
+      "dev": {
+        "n": 200,
+        "ge3": 42,
+        "ge4": 2,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 6,
+      "dev": {
+        "n": 200,
+        "ge3": 42,
+        "ge4": 2,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 7,
+      "dev": {
+        "n": 200,
+        "ge3": 36,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 8,
+      "dev": {
+        "n": 200,
+        "ge3": 36,
+        "ge4": 1,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 9,
+      "dev": {
+        "n": 200,
+        "ge3": 43,
+        "ge4": 3,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 10,
+      "dev": {
+        "n": 200,
+        "ge3": 38,
+        "ge4": 1,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 11,
+      "dev": {
+        "n": 200,
+        "ge3": 38,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 12,
+      "dev": {
+        "n": 200,
+        "ge3": 34,
+        "ge4": 1,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 13,
+      "dev": {
+        "n": 200,
+        "ge3": 41,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 14,
+      "dev": {
+        "n": 200,
+        "ge3": 41,
+        "ge4": 2,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 15,
+      "dev": {
+        "n": 200,
+        "ge3": 37,
+        "ge4": 1,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 16,
+      "dev": {
+        "n": 200,
+        "ge3": 42,
+        "ge4": 2,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 17,
+      "dev": {
+        "n": 200,
+        "ge3": 30,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 18,
+      "dev": {
+        "n": 200,
+        "ge3": 32,
+        "ge4": 3,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 19,
+      "dev": {
+        "n": 200,
+        "ge3": 42,
+        "ge4": 1,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 20,
+      "dev": {
+        "n": 200,
+        "ge3": 40,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 21,
+      "dev": {
+        "n": 200,
+        "ge3": 33,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 22,
+      "dev": {
+        "n": 200,
+        "ge3": 40,
+        "ge4": 3,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 23,
+      "dev": {
+        "n": 200,
+        "ge3": 43,
+        "ge4": 0,
+        "eq5": 0,
+        "exact": []
+      }
+    },
+    {
+      "seed": 24,
+      "dev": {
+        "n": 200,
+        "ge3": 36,
+        "ge4": 4,
+        "eq5": 1,
+        "exact": [
+          {
+            "draw": 1045,
+            "numbers": [
+              3,
+              5,
+              7,
+              10,
+              18
+            ],
+            "ticket": 4
+          }
+        ]
+      }
+    }
+  ]
+}
