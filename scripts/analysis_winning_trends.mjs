@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+import {loadHistory} from './replay_miniloto_1409.mjs';
+const hist=loadHistory().sort((a,b)=>a[0]-b[0]);
+function features(a){return {sum:a.reduce((x,y)=>x+y,0),odd:a.filter(x=>x%2).length,consecutive:Number(a.some((v,i)=>i&&v===a[i-1]+1)),band:a.map(n=>n<10?0:n<20?1:n<30?2:3).reduce((v,i)=>(v[i]++,v),[0,0,0,0]).join('-')}}
+function sum(rows){let counts=Array(32).fill(0),odd=Array(6).fill(0),consecutive=0,total=0,bands={},prev=[0,0,0,0,0,0];let by=new Map(hist.map(r=>[r[0],r]));for(let r of rows){let a=r.slice(2,7),f=features(a);for(let n of a)counts[n]++;odd[f.odd]++;consecutive+=f.consecutive;total+=f.sum;bands[f.band]=(bands[f.band]||0)+1;let p=by.get(r[0]-1);if(p)prev[a.filter(n=>p.slice(2,7).includes(n)).length]++;}return {n:rows.length,number_counts:counts.slice(1),mean_sum:total/rows.length,odd,consecutive,previous_overlap:prev,top_bands:Object.entries(bands).sort((a,b)=>b[1]-a[1]).slice(0,5)};}
+let odd=Array(6).fill(0),consecutive=0,total=0,n=0;for(let a=1;a<=27;a++)for(let b=a+1;b<=28;b++)for(let c=b+1;c<=29;c++)for(let d=c+1;d<=30;d++)for(let e=d+1;e<=31;e++){let f=features([a,b,c,d,e]);odd[f.odd]++;consecutive+=f.consecutive;total+=f.sum;n++;}
+let out={input:'GitHub miniloto-chunk-1..8 through 1415',periods:Object.fromEntries([[416,915],[916,1415],[1366,1415]].map(([a,b])=>[`${a}-${b}`,sum(hist.filter(r=>r[0]>=a&&r[0]<=b))])),theory:{n,mean_sum:total/n,odd,consecutive}};fs.writeFileSync('research/winning-trends-20261215.json',JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,2));

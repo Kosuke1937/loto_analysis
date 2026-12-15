@@ -1,0 +1,66 @@
+{
+  "method": "post-hoc exploratory; per-number rolling prior 50 actual next draw; correlated overlapping windows; not independent tests",
+  "periods": {
+    "51-915": {
+      "0-5": {
+        "opportunities": 4293,
+        "hits": 682
+      },
+      "15+": {
+        "opportunities": 289,
+        "hits": 36
+      },
+      "6-10": {
+        "opportunities": 17880,
+        "hits": 2906
+      },
+      "11-14": {
+        "opportunities": 4353,
+        "hits": 701
+      }
+    },
+    "916-1416": {
+      "6-10": {
+        "opportunities": 9875,
+        "hits": 1604
+      },
+      "11-14": {
+        "opportunities": 2582,
+        "hits": 428
+      },
+      "0-5": {
+        "opportunities": 2813,
+        "hits": 418
+      },
+      "15+": {
+        "opportunities": 261,
+        "hits": 55
+      }
+    }
+  },
+  "focus31": {
+    "6-10": {
+      "opportunities": 816,
+      "hits": 144
+    },
+    "11-14": {
+      "opportunities": 356,
+      "hits": 68
+    },
+    "0-5": {
+      "opportunities": 158,
+      "hits": 25
+    },
+    "15+": {
+      "opportunities": 36,
+      "hits": 12
+    }
+  },
+  "latest50": {
+    "range": [
+      1367,
+      1416
+    ],
+    "number31": 22
+  }
+}

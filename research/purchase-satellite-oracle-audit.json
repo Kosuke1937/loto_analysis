@@ -1,0 +1,387 @@
+{
+  "warning": "4-number cores identified from future results; oracle diagnostic, not a predraw forecast",
+  "results": [
+    {
+      "draw": 1407,
+      "core": [
+        7,
+        13,
+        15,
+        28
+      ],
+      "purchased": 29,
+      "winner": 26,
+      "history": [
+        1107,
+        1406
+      ],
+      "ranks": [
+        {
+          "n": 29,
+          "pair": 34,
+          "triple": 10,
+          "rank": 1
+        },
+        {
+          "n": 27,
+          "pair": 32,
+          "triple": 6,
+          "rank": 2
+        },
+        {
+          "n": 9,
+          "pair": 29,
+          "triple": 6,
+          "rank": 3
+        },
+        {
+          "n": 14,
+          "pair": 29,
+          "triple": 3,
+          "rank": 4
+        },
+        {
+          "n": 18,
+          "pair": 28,
+          "triple": 4,
+          "rank": 5
+        },
+        {
+          "n": 20,
+          "pair": 28,
+          "triple": 5,
+          "rank": 6
+        },
+        {
+          "n": 2,
+          "pair": 27,
+          "triple": 7,
+          "rank": 7
+        },
+        {
+          "n": 17,
+          "pair": 27,
+          "triple": 4,
+          "rank": 8
+        },
+        {
+          "n": 21,
+          "pair": 27,
+          "triple": 4,
+          "rank": 9
+        },
+        {
+          "n": 4,
+          "pair": 26,
+          "triple": 3,
+          "rank": 10
+        },
+        {
+          "n": 16,
+          "pair": 26,
+          "triple": 3,
+          "rank": 11
+        },
+        {
+          "n": 19,
+          "pair": 26,
+          "triple": 5,
+          "rank": 12
+        },
+        {
+          "n": 1,
+          "pair": 25,
+          "triple": 3,
+          "rank": 13
+        },
+        {
+          "n": 11,
+          "pair": 25,
+          "triple": 3,
+          "rank": 14
+        },
+        {
+          "n": 24,
+          "pair": 25,
+          "triple": 6,
+          "rank": 15
+        },
+        {
+          "n": 26,
+          "pair": 25,
+          "triple": 5,
+          "rank": 16
+        },
+        {
+          "n": 3,
+          "pair": 24,
+          "triple": 3,
+          "rank": 17
+        },
+        {
+          "n": 22,
+          "pair": 24,
+          "triple": 2,
+          "rank": 18
+        },
+        {
+          "n": 31,
+          "pair": 24,
+          "triple": 2,
+          "rank": 19
+        },
+        {
+          "n": 12,
+          "pair": 23,
+          "triple": 2,
+          "rank": 20
+        },
+        {
+          "n": 25,
+          "pair": 23,
+          "triple": 5,
+          "rank": 21
+        },
+        {
+          "n": 23,
+          "pair": 20,
+          "triple": 4,
+          "rank": 22
+        },
+        {
+          "n": 30,
+          "pair": 20,
+          "triple": 3,
+          "rank": 23
+        },
+        {
+          "n": 5,
+          "pair": 19,
+          "triple": 2,
+          "rank": 24
+        },
+        {
+          "n": 10,
+          "pair": 17,
+          "triple": 1,
+          "rank": 25
+        },
+        {
+          "n": 8,
+          "pair": 16,
+          "triple": 1,
+          "rank": 26
+        },
+        {
+          "n": 6,
+          "pair": 15,
+          "triple": 3,
+          "rank": 27
+        }
+      ],
+      "purchased_rank": {
+        "n": 29,
+        "pair": 34,
+        "triple": 10,
+        "rank": 1
+      },
+      "winning_rank": {
+        "n": 26,
+        "pair": 25,
+        "triple": 5,
+        "rank": 16
+      }
+    },
+    {
+      "draw": 1409,
+      "core": [
+        14,
+        21,
+        30,
+        31
+      ],
+      "purchased": 27,
+      "winner": 22,
+      "history": [
+        1109,
+        1408
+      ],
+      "ranks": [
+        {
+          "n": 11,
+          "pair": 41,
+          "triple": 14,
+          "rank": 1
+        },
+        {
+          "n": 27,
+          "pair": 40,
+          "triple": 13,
+          "rank": 2
+        },
+        {
+          "n": 4,
+          "pair": 35,
+          "triple": 9,
+          "rank": 3
+        },
+        {
+          "n": 29,
+          "pair": 35,
+          "triple": 6,
+          "rank": 4
+        },
+        {
+          "n": 10,
+          "pair": 32,
+          "triple": 7,
+          "rank": 5
+        },
+        {
+          "n": 12,
+          "pair": 32,
+          "triple": 6,
+          "rank": 6
+        },
+        {
+          "n": 3,
+          "pair": 31,
+          "triple": 11,
+          "rank": 7
+        },
+        {
+          "n": 7,
+          "pair": 31,
+          "triple": 12,
+          "rank": 8
+        },
+        {
+          "n": 20,
+          "pair": 31,
+          "triple": 8,
+          "rank": 9
+        },
+        {
+          "n": 1,
+          "pair": 30,
+          "triple": 7,
+          "rank": 10
+        },
+        {
+          "n": 25,
+          "pair": 29,
+          "triple": 3,
+          "rank": 11
+        },
+        {
+          "n": 18,
+          "pair": 28,
+          "triple": 12,
+          "rank": 12
+        },
+        {
+          "n": 23,
+          "pair": 28,
+          "triple": 9,
+          "rank": 13
+        },
+        {
+          "n": 13,
+          "pair": 27,
+          "triple": 3,
+          "rank": 14
+        },
+        {
+          "n": 19,
+          "pair": 27,
+          "triple": 7,
+          "rank": 15
+        },
+        {
+          "n": 9,
+          "pair": 26,
+          "triple": 2,
+          "rank": 16
+        },
+        {
+          "n": 17,
+          "pair": 26,
+          "triple": 6,
+          "rank": 17
+        },
+        {
+          "n": 28,
+          "pair": 26,
+          "triple": 4,
+          "rank": 18
+        },
+        {
+          "n": 2,
+          "pair": 25,
+          "triple": 6,
+          "rank": 19
+        },
+        {
+          "n": 5,
+          "pair": 25,
+          "triple": 4,
+          "rank": 20
+        },
+        {
+          "n": 26,
+          "pair": 24,
+          "triple": 6,
+          "rank": 21
+        },
+        {
+          "n": 6,
+          "pair": 23,
+          "triple": 8,
+          "rank": 22
+        },
+        {
+          "n": 16,
+          "pair": 22,
+          "triple": 2,
+          "rank": 23
+        },
+        {
+          "n": 22,
+          "pair": 20,
+          "triple": 2,
+          "rank": 24
+        },
+        {
+          "n": 8,
+          "pair": 19,
+          "triple": 4,
+          "rank": 25
+        },
+        {
+          "n": 24,
+          "pair": 19,
+          "triple": 5,
+          "rank": 26
+        },
+        {
+          "n": 15,
+          "pair": 16,
+          "triple": 1,
+          "rank": 27
+        }
+      ],
+      "purchased_rank": {
+        "n": 27,
+        "pair": 40,
+        "triple": 13,
+        "rank": 2
+      },
+      "winning_rank": {
+        "n": 22,
+        "pair": 20,
+        "triple": 2,
+        "rank": 24
+      }
+    }
+  ]
+}

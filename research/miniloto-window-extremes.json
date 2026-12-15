@@ -1,0 +1,49 @@
+{
+  "n": 1416,
+  "window": 50,
+  "observed": {
+    "max": 22,
+    "examples": [
+      {
+        "number": 23,
+        "end": 1062,
+        "count": 22
+      },
+      {
+        "number": 23,
+        "end": 1063,
+        "count": 22
+      },
+      {
+        "number": 23,
+        "end": 1064,
+        "count": 22
+      },
+      {
+        "number": 23,
+        "end": 1065,
+        "count": 22
+      },
+      {
+        "number": 23,
+        "end": 1066,
+        "count": 22
+      },
+      {
+        "number": 31,
+        "end": 1415,
+        "count": 22
+      },
+      {
+        "number": 31,
+        "end": 1416,
+        "count": 22
+      }
+    ]
+  },
+  "repetitions": 2000,
+  "seed": 187235,
+  "probability_any_window_at_least_observed": 0.031484257871064465,
+  "probability_any_window_at_least_22": 0.031484257871064465,
+  "caution": "post-hoc broad null simulation; no prediction claim; assumes fair independent draws and complete history"
+}
