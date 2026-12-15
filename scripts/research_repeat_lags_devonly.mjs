@@ -1,0 +1,7 @@
+import fs from 'node:fs';import {loadHistory} from './replay_miniloto_1409.mjs';
+const rows=loadHistory(),by=new Map(rows.map(r=>[r[0],r]));
+// Retrospectively chosen from known repeat pairs; NOT a pre-result rule.
+const lags=[226,270,359,385,100,150,200,250,300,50,75,125,175,225,275,325,375];
+function select(t){let out=[],seen=new Set();for(let lag of lags){let r=by.get(t-lag);if(!r)continue;let a=r.slice(2,7),key=a.join(',');if(!seen.has(key)){out.push({lag,numbers:a});seen.add(key)}if(out.length===10)break;}if(out.length!==10)throw Error('not ten '+t);return out}
+function evalp(lo,hi){let res={n:0,ge3:0,ge4:0,eq5:0,hits:[]};for(let t=lo;t<=hi;t++){let a=select(t),win=by.get(t).slice(2,7),best=Math.max(...a.map(x=>x.numbers.filter(n=>win.includes(n)).length));res.n++;res.ge3+=+(best>=3);res.ge4+=+(best>=4);res.eq5+=+(best===5);if(best===5)res.hits.push({draw:t,win,prior_lag:a.find(x=>x.numbers.join(',')===win.join(',')).lag});}return res}
+const out={warning:'Lags 226,270,359,385 were fitted to known repeated wins through 1100; check period previously researched and not independent.',lags,development:[386,1100],check:[1101,1415],development_result:evalp(386,1100),check_result:evalp(1101,1415)};fs.writeFileSync('research/research-repeat-lags-devonly-exploratory.json',JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,2));
