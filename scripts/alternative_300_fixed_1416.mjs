@@ -1,0 +1,8 @@
+import fs from 'node:fs';
+import {loadHistory} from './replay_miniloto_1409.mjs';
+const rows=loadHistory(), supplement=JSON.parse(fs.readFileSync('data/miniloto-1416-verified.json','utf8'));rows.push([supplement.draw,supplement.date,...supplement.main,supplement.bonus]);const data=new Map(rows.map(r=>[r[0],r.slice(2,7)]));
+// Fixed independent of observed winning results: sample five-number combinations
+// using a draw-specific xorshift seed, prohibiting shared triples between tickets.
+function pick(t,seed){let s=(Math.imul(t,2654435761)^seed)>>>0;function rnd(n){s^=s<<13;s^=s>>>17;s^=s<<5;s>>>=0;return Math.floor(s/4294967296*n)}let out=[];while(out.length<10){let a=Array.from({length:31},(_,i)=>i+1);for(let i=0;i<5;i++){let j=i+rnd(31-i);[a[i],a[j]]=[a[j],a[i]]}a=a.slice(0,5).sort((x,y)=>x-y);if(out.every(b=>a.filter(n=>b.includes(n)).length<=2))out.push(a)}return out;}
+let records=[],summary={n:0,ge3:0,ge4:0,eq5:0};for(let t=1117;t<=1416;t++){let w=data.get(t);if(!w)throw Error('missing draw '+t);let tickets=pick(t,1),best=Math.max(...tickets.map(a=>a.filter(n=>w.includes(n)).length));summary.n++;summary.ge3+=+(best>=3);summary.ge4+=+(best>=4);summary.eq5+=+(best===5);records.push({draw:t,tickets,best});}
+fs.writeFileSync('research/alternative-300-fixed-through-1416.json',JSON.stringify({method:'fixed deterministic pseudorandom control; xorshift seed=1; no winner information used by generator',period:[1117,1416],warning:'previously researched data, not prospectively frozen; baseline only',summary,records}));console.log(JSON.stringify(summary));
