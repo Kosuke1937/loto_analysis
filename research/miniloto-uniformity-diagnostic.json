@@ -1,0 +1,22 @@
+{
+  "period": [
+    416,
+    1415
+  ],
+  "n": 1000,
+  "simulation_count": 2000,
+  "seed": 20261215,
+  "observed": {
+    "chi": 37.512400000000014,
+    "overlap": 825,
+    "bonus": 136
+  },
+  "expected_overlap": 805.6451612903226,
+  "expected_bonus": 161.1290322580645,
+  "monte_carlo_p": {
+    "chi": 0.06046976511744128,
+    "overlap": 0.440279860069965,
+    "bonus": 0.035982008995502246
+  },
+  "note": "Exploratory global tests, not predictive validation; multiple testing and prior analysis exposure apply."
+}
