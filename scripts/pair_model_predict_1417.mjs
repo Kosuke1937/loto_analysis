@@ -1,0 +1,9 @@
+// Fixed exploratory regime model, prior data only; no outcome-driven tuning.
+import fs from 'node:fs';import {loadHistory} from './replay_miniloto_1409.mjs';
+let rows=loadHistory().filter(x=>x[0]<=1415);let x=JSON.parse(fs.readFileSync('data/miniloto-1416-verified.json'));rows.push([x.draw,x.date,...x.main,x.bonus]);let h=new Map(rows.map(r=>[r[0],r.slice(2,7)]));
+function comb(a,k){let out=[];function walk(i,s){if(s.length===k){out.push(s.join(','));return;}for(;i<=a.length-(k-s.length);i++)walk(i+1,[...s,a[i]]);}walk(0,[]);return out}
+function forecast(t){let prev=h.get(t-1),N=300,pm=new Map();for(let i=t-300;i<t;i++){let row=h.get(i);if(!row)throw Error('missing '+i);for(let k of comb(row,2))pm.set(k,(pm.get(k)||0)+1);}
+let state=(t^0x9e3779b9)>>>0;function rand(k){state^=state<<13;state^=state>>>17;state^=state<<5;state>>>=0;return Math.floor(state/4294967296*k)}let seen=new Set(),pool=[];while(pool.length<1024){let a=Array.from({length:31},(_,i)=>i+1);for(let j=0;j<5;j++){let k=j+rand(31-j);[a[j],a[k]]=[a[k],a[j]]}a=a.slice(0,5).sort((a,b)=>a-b);let k=a.join(',');if(!seen.has(k)){seen.add(k);pool.push({a,index:pool.length,score:comb(a,2).reduce((v,k)=>v+(pm.get(k)||0),0)+0.5*a.filter(n=>prev.includes(n)).length})}}
+let out={};for(let method of ['pairmodel','random']){let selected=[],a=pool.slice();if(method==='pairmodel')a.sort((x,y)=>y.score-x.score||x.index-y.index);for(let c of a){if(selected.every(z=>z.filter(n=>c.a.includes(n)).length<=2)&&c.a.every(n=>selected.filter(z=>z.includes(n)).length<4))selected.push(c.a);if(selected.length===10)break;}if(selected.length!==10)throw Error('insufficient candidates');out[method]=selected;}return{draw:t,history_end:t-1,conditioning_count:N,methods:out};}
+
+let q=forecast(1417);fs.writeFileSync('research/pair-model-1417-prediction.json',JSON.stringify({generated_utc:new Date().toISOString(),model:'pairmodel experimental, not adopted',...q},null,2));console.log(JSON.stringify(q,null,2));
