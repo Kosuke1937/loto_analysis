@@ -1,0 +1,78 @@
+{
+  "warning": "Lags 226,270,359,385 were fitted to known repeated wins through 1100; check period previously researched and not independent.",
+  "lags": [
+    226,
+    270,
+    359,
+    385,
+    100,
+    150,
+    200,
+    250,
+    300,
+    50,
+    75,
+    125,
+    175,
+    225,
+    275,
+    325,
+    375
+  ],
+  "development": [
+    386,
+    1100
+  ],
+  "check": [
+    1101,
+    1415
+  ],
+  "development_result": {
+    "n": 715,
+    "ge3": 139,
+    "ge4": 5,
+    "eq5": 3,
+    "hits": [
+      {
+        "draw": 532,
+        "win": [
+          5,
+          10,
+          21,
+          27,
+          28
+        ],
+        "prior_lag": 385
+      },
+      {
+        "draw": 858,
+        "win": [
+          6,
+          14,
+          15,
+          25,
+          26
+        ],
+        "prior_lag": 226
+      },
+      {
+        "draw": 1045,
+        "win": [
+          3,
+          5,
+          7,
+          10,
+          18
+        ],
+        "prior_lag": 359
+      }
+    ]
+  },
+  "check_result": {
+    "n": 315,
+    "ge3": 55,
+    "ge4": 6,
+    "eq5": 0,
+    "hits": []
+  }
+}
