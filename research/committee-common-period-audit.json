@@ -1,0 +1,7057 @@
+{
+  "source": "https://github.com/Kosuke1937/loto_analysis/blob/main/data/miniloto-assembly-vnext-fixed-audit.json",
+  "period": [
+    1200,
+    1399
+  ],
+  "warning": "Previously researched; archived reconstructed committee, not purchased or independently prospectively frozen; archival candidates not preserved here",
+  "total": {
+    "committee": {
+      "n": 200,
+      "ge3": 41,
+      "ge4": 3,
+      "eq5": 1,
+      "num": 830,
+      "pair": 425,
+      "triple": 60
+    },
+    "assembly": {
+      "n": 200,
+      "ge3": 39,
+      "ge4": 3,
+      "eq5": 0,
+      "num": 824,
+      "pair": 401,
+      "triple": 49
+    },
+    "nn": {
+      "n": 200,
+      "ge3": 39,
+      "ge4": 2,
+      "eq5": 0,
+      "num": 649,
+      "pair": 404,
+      "triple": 51
+    },
+    "gap": {
+      "n": 200,
+      "ge3": 32,
+      "ge4": 3,
+      "eq5": 0,
+      "num": 708,
+      "pair": 354,
+      "triple": 49
+    },
+    "random": {
+      "n": 200,
+      "ge3": 38,
+      "ge4": 1,
+      "eq5": 0,
+      "num": 835,
+      "pair": 395,
+      "triple": 43
+    }
+  },
+  "rows": [
+    {
+      "draw": 1200,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1201,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1202,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1203,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1204,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1205,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1206,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1207,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1208,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1209,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 4,
+          "num": 4,
+          "pair": 6,
+          "triple": 4
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1210,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1211,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1212,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 5,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1213,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1214,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1215,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1216,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1217,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1218,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1219,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1220,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1221,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1222,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1223,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1224,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1225,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1226,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1227,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1228,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1229,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1230,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1231,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1232,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1233,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1234,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1235,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1236,
+      "methods": {
+        "committee": {
+          "best": 4,
+          "num": 5,
+          "pair": 7,
+          "triple": 4
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1237,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1238,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1239,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1240,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1241,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1242,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1243,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1244,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1245,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 4,
+          "num": 4,
+          "pair": 6,
+          "triple": 4
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1246,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1247,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 5,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1248,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1249,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1250,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1251,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 4,
+          "num": 5,
+          "pair": 6,
+          "triple": 4
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1252,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 7,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1253,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1254,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1255,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 6,
+          "triple": 2
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1256,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1257,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 5,
+          "pair": 7,
+          "triple": 3
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1258,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1259,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1260,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1261,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1262,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1263,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 4,
+          "num": 5,
+          "pair": 6,
+          "triple": 4
+        }
+      }
+    },
+    {
+      "draw": 1264,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 2
+        }
+      }
+    },
+    {
+      "draw": 1265,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1266,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1267,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1268,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1269,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1270,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1271,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1272,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1273,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1274,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1275,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1276,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1277,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1278,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 5,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1279,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1280,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1281,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1282,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1283,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1284,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1285,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1286,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1287,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1288,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 5,
+          "pair": 5,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1289,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1290,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 7,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1291,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 6,
+          "triple": 2
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1292,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1293,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1294,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 2
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1295,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1296,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 6,
+          "triple": 2
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1297,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1298,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 2
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 4,
+          "num": 5,
+          "pair": 8,
+          "triple": 5
+        },
+        "gap": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1299,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1300,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1301,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1302,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1303,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1304,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1305,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1306,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1307,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1308,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1309,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1310,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1311,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1312,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1313,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1314,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1315,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1316,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 6,
+          "triple": 3
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1317,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1318,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1319,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1320,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1321,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 2
+        }
+      }
+    },
+    {
+      "draw": 1322,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1323,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1324,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 2
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1325,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1326,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1327,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 2
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1328,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1329,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 4,
+          "num": 5,
+          "pair": 8,
+          "triple": 5
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1330,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1331,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1332,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1333,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1334,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1335,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1336,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1337,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1338,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1339,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 7,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1340,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1341,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1342,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1343,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1344,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1345,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1346,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1347,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1348,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1349,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1350,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1351,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1352,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1353,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1354,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1355,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1356,
+      "methods": {
+        "committee": {
+          "best": 4,
+          "num": 4,
+          "pair": 6,
+          "triple": 4
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1357,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1358,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1359,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1360,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1361,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1362,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 2,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1363,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1364,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1365,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 0,
+          "num": 0,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1366,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1367,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 2
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 1
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1368,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 6,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1369,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1370,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 3,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1371,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1372,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1373,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1374,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1375,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 4,
+          "num": 5,
+          "pair": 9,
+          "triple": 5
+        },
+        "gap": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1376,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 4,
+          "triple": 0
+        },
+        "gap": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 2
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1377,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 5,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1378,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1379,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1380,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1381,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1382,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1383,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 2,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1384,
+      "methods": {
+        "committee": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1385,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1386,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 6,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 4,
+          "num": 4,
+          "pair": 6,
+          "triple": 4
+        },
+        "nn": {
+          "best": 3,
+          "num": 5,
+          "pair": 7,
+          "triple": 3
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 5,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1387,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 6,
+          "triple": 1
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1388,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 5,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1389,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1390,
+      "methods": {
+        "committee": {
+          "best": 3,
+          "num": 4,
+          "pair": 3,
+          "triple": 1
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1391,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1392,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1393,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1394,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 5,
+          "pair": 4,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1395,
+      "methods": {
+        "committee": {
+          "best": 5,
+          "num": 5,
+          "pair": 10,
+          "triple": 10
+        },
+        "assembly": {
+          "best": 4,
+          "num": 5,
+          "pair": 9,
+          "triple": 5
+        },
+        "nn": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "gap": {
+          "best": 3,
+          "num": 4,
+          "pair": 4,
+          "triple": 1
+        },
+        "random": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1396,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 3,
+          "num": 5,
+          "pair": 3,
+          "triple": 1
+        }
+      }
+    },
+    {
+      "draw": 1397,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 4,
+          "pair": 1,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 4,
+          "pair": 2,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 5,
+          "pair": 2,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1398,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 3,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "nn": {
+          "best": 2,
+          "num": 3,
+          "pair": 2,
+          "triple": 0
+        },
+        "gap": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        },
+        "random": {
+          "best": 1,
+          "num": 4,
+          "pair": 0,
+          "triple": 0
+        }
+      }
+    },
+    {
+      "draw": 1399,
+      "methods": {
+        "committee": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "assembly": {
+          "best": 2,
+          "num": 5,
+          "pair": 3,
+          "triple": 0
+        },
+        "nn": {
+          "best": 1,
+          "num": 1,
+          "pair": 0,
+          "triple": 0
+        },
+        "gap": {
+          "best": 1,
+          "num": 3,
+          "pair": 0,
+          "triple": 0
+        },
+        "random": {
+          "best": 2,
+          "num": 3,
+          "pair": 1,
+          "triple": 0
+        }
+      }
+    }
+  ]
+}
