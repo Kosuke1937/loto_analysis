@@ -1,0 +1,1141 @@
+{
+  "draw": 1418,
+  "created_utc": "2026-12-22T07:42:35.069Z",
+  "status": "exploratory reference, single manually specified change; no backtest; not proof of increased probability",
+  "base_model": "1409-Reconstructed-1415-spec",
+  "history_end": 1417,
+  "groups": {
+    "A": [
+      4,
+      9,
+      21,
+      22,
+      25
+    ],
+    "B": [
+      3,
+      5,
+      8,
+      10,
+      20,
+      23,
+      24,
+      26
+    ],
+    "C": [
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      27
+    ],
+    "D": [
+      2,
+      28,
+      31
+    ],
+    "O": [
+      1,
+      6,
+      7,
+      15,
+      19,
+      29,
+      30
+    ]
+  },
+  "source": "research/miniloto-1418-reconstructed-predraw.json",
+  "geometry": {
+    "assumed_columns": 5,
+    "old": 12,
+    "new": 2,
+    "delta_rows": -2,
+    "delta_columns": 0,
+    "caveat": "layout must be confirmed; vertical move is not a prediction signal"
+  },
+  "change": "ticket 10: 12 -> 02, to cover second F-D number and remove the 4-number run; other tickets unchanged",
+  "base": {
+    "details": [
+      {
+        "ticket": 1,
+        "numbers": [
+          4,
+          5,
+          11,
+          29,
+          30
+        ],
+        "flow": [
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "coarse": [
+          1,
+          2,
+          0
+        ],
+        "band": "2-1-1-1",
+        "band_probability": 0.042375125801154725,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "ticket": 2,
+        "numbers": [
+          4,
+          13,
+          16,
+          27,
+          31
+        ],
+        "flow": [
+          1,
+          0,
+          3,
+          1,
+          0
+        ],
+        "coarse": [
+          1,
+          3,
+          1
+        ],
+        "band": "1-2-1-1",
+        "band_probability": 0.047672016526299064,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "ticket": 3,
+        "numbers": [
+          1,
+          10,
+          12,
+          21,
+          31
+        ],
+        "flow": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "coarse": [
+          1,
+          2,
+          1
+        ],
+        "band": "1-2-1-1",
+        "band_probability": 0.047672016526299064,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "ticket": 4,
+        "numbers": [
+          1,
+          3,
+          11,
+          20,
+          31
+        ],
+        "flow": [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "coarse": [
+          0,
+          3,
+          1
+        ],
+        "band": "2-1-1-1",
+        "band_probability": 0.042375125801154725,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 0,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "ticket": 5,
+        "numbers": [
+          14,
+          17,
+          21,
+          27,
+          30
+        ],
+        "flow": [
+          1,
+          0,
+          3,
+          0,
+          1
+        ],
+        "coarse": [
+          1,
+          3,
+          0
+        ],
+        "band": "0-2-2-1",
+        "band_probability": 0.023836008263149532,
+        "run3": false,
+        "coords": [
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "ticket": 6,
+        "numbers": [
+          1,
+          16,
+          17,
+          22,
+          23
+        ],
+        "flow": [
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "coarse": [
+          1,
+          3,
+          0
+        ],
+        "band": "1-2-2-0",
+        "band_probability": 0.10726203718417289,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 2
+          }
+        ]
+      },
+      {
+        "ticket": 7,
+        "numbers": [
+          6,
+          11,
+          14,
+          17,
+          25
+        ],
+        "flow": [
+          1,
+          0,
+          3,
+          0,
+          1
+        ],
+        "coarse": [
+          1,
+          3,
+          0
+        ],
+        "band": "1-3-1-0",
+        "band_probability": 0.06356268870173208,
+        "run3": false,
+        "coords": [
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "ticket": 8,
+        "numbers": [
+          4,
+          9,
+          18,
+          19,
+          31
+        ],
+        "flow": [
+          2,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coarse": [
+          2,
+          1,
+          1
+        ],
+        "band": "2-2-0-1",
+        "band_probability": 0.019068806610519625,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "ticket": 9,
+        "numbers": [
+          10,
+          16,
+          21,
+          29,
+          30
+        ],
+        "flow": [
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "coarse": [
+          1,
+          2,
+          0
+        ],
+        "band": "0-2-2-1",
+        "band_probability": 0.023836008263149532,
+        "run3": false,
+        "coords": [
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "ticket": 10,
+        "numbers": [
+          11,
+          12,
+          13,
+          14,
+          18
+        ],
+        "flow": [
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        "coarse": [
+          0,
+          5,
+          0
+        ],
+        "band": "0-5-0-0",
+        "band_probability": 0.0014831294030404152,
+        "run3": true,
+        "coords": [
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 2
+          }
+        ]
+      }
+    ],
+    "union": 24,
+    "coverage": {
+      "A": {
+        "covered": [
+          4,
+          9,
+          21,
+          22,
+          25
+        ],
+        "total": 5
+      },
+      "B": {
+        "covered": [
+          3,
+          5,
+          10,
+          20,
+          23
+        ],
+        "total": 8
+      },
+      "C": {
+        "covered": [
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          27
+        ],
+        "total": 8
+      },
+      "D": {
+        "covered": [
+          31
+        ],
+        "total": 3
+      },
+      "O": {
+        "covered": [
+          1,
+          6,
+          19,
+          29,
+          30
+        ],
+        "total": 7
+      }
+    },
+    "max_number": 4,
+    "max_pair": 2,
+    "max_triple": 1,
+    "run3_count": 1,
+    "bands": {
+      "2-1-1-1": 2,
+      "1-2-1-1": 2,
+      "0-2-2-1": 2,
+      "1-2-2-0": 1,
+      "1-3-1-0": 1,
+      "2-2-0-1": 1,
+      "0-5-0-0": 1
+    },
+    "previous_bonus_excluded": true
+  },
+  "reference": {
+    "details": [
+      {
+        "ticket": 1,
+        "numbers": [
+          4,
+          5,
+          11,
+          29,
+          30
+        ],
+        "flow": [
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "coarse": [
+          1,
+          2,
+          0
+        ],
+        "band": "2-1-1-1",
+        "band_probability": 0.042375125801154725,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "ticket": 2,
+        "numbers": [
+          4,
+          13,
+          16,
+          27,
+          31
+        ],
+        "flow": [
+          1,
+          0,
+          3,
+          1,
+          0
+        ],
+        "coarse": [
+          1,
+          3,
+          1
+        ],
+        "band": "1-2-1-1",
+        "band_probability": 0.047672016526299064,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "ticket": 3,
+        "numbers": [
+          1,
+          10,
+          12,
+          21,
+          31
+        ],
+        "flow": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "coarse": [
+          1,
+          2,
+          1
+        ],
+        "band": "1-2-1-1",
+        "band_probability": 0.047672016526299064,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "ticket": 4,
+        "numbers": [
+          1,
+          3,
+          11,
+          20,
+          31
+        ],
+        "flow": [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "coarse": [
+          0,
+          3,
+          1
+        ],
+        "band": "2-1-1-1",
+        "band_probability": 0.042375125801154725,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 0,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "ticket": 5,
+        "numbers": [
+          14,
+          17,
+          21,
+          27,
+          30
+        ],
+        "flow": [
+          1,
+          0,
+          3,
+          0,
+          1
+        ],
+        "coarse": [
+          1,
+          3,
+          0
+        ],
+        "band": "0-2-2-1",
+        "band_probability": 0.023836008263149532,
+        "run3": false,
+        "coords": [
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "ticket": 6,
+        "numbers": [
+          1,
+          16,
+          17,
+          22,
+          23
+        ],
+        "flow": [
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "coarse": [
+          1,
+          3,
+          0
+        ],
+        "band": "1-2-2-0",
+        "band_probability": 0.10726203718417289,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 2
+          }
+        ]
+      },
+      {
+        "ticket": 7,
+        "numbers": [
+          6,
+          11,
+          14,
+          17,
+          25
+        ],
+        "flow": [
+          1,
+          0,
+          3,
+          0,
+          1
+        ],
+        "coarse": [
+          1,
+          3,
+          0
+        ],
+        "band": "1-3-1-0",
+        "band_probability": 0.06356268870173208,
+        "run3": false,
+        "coords": [
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "ticket": 8,
+        "numbers": [
+          4,
+          9,
+          18,
+          19,
+          31
+        ],
+        "flow": [
+          2,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coarse": [
+          2,
+          1,
+          1
+        ],
+        "band": "2-2-0-1",
+        "band_probability": 0.019068806610519625,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "ticket": 9,
+        "numbers": [
+          10,
+          16,
+          21,
+          29,
+          30
+        ],
+        "flow": [
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "coarse": [
+          1,
+          2,
+          0
+        ],
+        "band": "0-2-2-1",
+        "band_probability": 0.023836008263149532,
+        "run3": false,
+        "coords": [
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "ticket": 10,
+        "numbers": [
+          2,
+          11,
+          13,
+          14,
+          18
+        ],
+        "flow": [
+          0,
+          0,
+          4,
+          1,
+          0
+        ],
+        "coarse": [
+          0,
+          4,
+          1
+        ],
+        "band": "1-4-0-0",
+        "band_probability": 0.011123470522803115,
+        "run3": false,
+        "coords": [
+          {
+            "row": 0,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 2
+          }
+        ]
+      }
+    ],
+    "union": 25,
+    "coverage": {
+      "A": {
+        "covered": [
+          4,
+          9,
+          21,
+          22,
+          25
+        ],
+        "total": 5
+      },
+      "B": {
+        "covered": [
+          3,
+          5,
+          10,
+          20,
+          23
+        ],
+        "total": 8
+      },
+      "C": {
+        "covered": [
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          27
+        ],
+        "total": 8
+      },
+      "D": {
+        "covered": [
+          2,
+          31
+        ],
+        "total": 3
+      },
+      "O": {
+        "covered": [
+          1,
+          6,
+          19,
+          29,
+          30
+        ],
+        "total": 7
+      }
+    },
+    "max_number": 4,
+    "max_pair": 2,
+    "max_triple": 1,
+    "run3_count": 0,
+    "bands": {
+      "2-1-1-1": 2,
+      "1-2-1-1": 2,
+      "0-2-2-1": 2,
+      "1-2-2-0": 1,
+      "1-3-1-0": 1,
+      "2-2-0-1": 1,
+      "1-4-0-0": 1
+    },
+    "previous_bonus_excluded": true
+  }
+}
