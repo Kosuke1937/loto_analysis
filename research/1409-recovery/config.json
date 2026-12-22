@@ -1,0 +1,22 @@
+{
+  "model_id": "1409-Reconstructed-1415-spec-audited",
+  "status": "research-only; not original 1409 selector",
+  "history": {"shape": 500, "cooccurrence": 300, "flow_lookback": 5},
+  "previous_bonus_excluded": true,
+  "cell_top_k": 150,
+  "layers": ["B","A","A","B","B","A","A","B","B","D"],
+  "roles": ["main","main","main","main","main","main","1407","D-mix","D2-rescue","Tail/Rare"],
+  "layer_cutoffs": [25,10,3],
+  "limits": {"cell":1,"band":2,"coarse":3,"fine":2,"number":4,"pair":2,"triple":1,"union":24},
+  "weights": [
+    {"T":0.28,"P":0.025,"logJ":1.9,"logB":0.32},
+    {"T":0.19,"P":0.015,"logJ":2.3,"logB":0.35},
+    {"T":0.31,"P":0.012,"logJ":0.35,"dPositive":1.2},
+    {"T":0.31,"P":0.009,"logJ":0.25,"dTwo":1.8},
+    {"T":0.41,"P":0.012,"logJ":-0.5,"bandZero":1.4}
+  ],
+  "new_number": {"first4":0.12,"middle_threshold":20,"middle_low":0.35,"middle_high":-0.75,"last_threshold":22,"last_low":0.60,"last_high":-1.05},
+  "sum_center":82,"sum_penalty":0.01,"run3_penalty":0.2,
+  "template_audit": {"coverage":{"A":0.5,"B":0.5,"C":0.5,"D":0.5,"O":0.33},"union_min":20,"union_max":24,"number":4,"pair":2,"triple":1,"run3":1},
+  "conditional": {"metric":"Triple","tie_break":"numeric lexicographic","previous_bonus_excluded":false,"number":4,"pair":2,"triple":1}
+}
