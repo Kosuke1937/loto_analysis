@@ -1,0 +1,1236 @@
+{
+  "warning": "Exploratory previously studied period; oracle winner cell known only after draw; within-cell rankings only, not 10-ticket performance. Past scores use only prior 300 draws.",
+  "algorithm": "T descending, P descending, numerical lex ascending; previous bonus excluded; rank one-based",
+  "development": {
+    "draws": 30,
+    "excluded": 5,
+    "within150": 11,
+    "random_expected_within150": 14.989688449018429,
+    "first": 0,
+    "top10": 3,
+    "median_percentile": 0.6645502645502646,
+    "mean_percentile": 0.6102677062643537
+  },
+  "check": {
+    "draws": 30,
+    "excluded": 4,
+    "within150": 13,
+    "random_expected_within150": 13.394161841978823,
+    "first": 0,
+    "top10": 1,
+    "median_percentile": 0.4722222222222222,
+    "mean_percentile": 0.4903575900517249
+  },
+  "total": {
+    "draws": 60,
+    "excluded": 9,
+    "within150": 24,
+    "random_expected_within150": 28.383850290997255,
+    "first": 0,
+    "top10": 4,
+    "median_percentile": 0.625,
+    "mean_percentile": 0.5491370587834057
+  },
+  "results": [
+    {
+      "draw": 1300,
+      "history_end": 1299,
+      "winner": [
+        1,
+        4,
+        16,
+        27,
+        31
+      ],
+      "previous_bonus": 7,
+      "excluded": false,
+      "oracle_cell": "1,2,0,2,1,1,1",
+      "population": 1344,
+      "winning_P": 76,
+      "winning_T": 8,
+      "rank": 454,
+      "tie_group": 7,
+      "within_top150": false
+    },
+    {
+      "draw": 1301,
+      "history_end": 1300,
+      "winner": [
+        13,
+        15,
+        25,
+        26,
+        27
+      ],
+      "previous_bonus": 15,
+      "excluded": true,
+      "oracle_cell": "1,2,1,0,2,3,0",
+      "population": 254,
+      "winning_P": 64,
+      "winning_T": 5,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1302,
+      "history_end": 1301,
+      "winner": [
+        6,
+        11,
+        12,
+        17,
+        24
+      ],
+      "previous_bonus": 17,
+      "excluded": true,
+      "oracle_cell": "0,3,1,1,3,1,0",
+      "population": 325,
+      "winning_P": 51,
+      "winning_T": 6,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1303,
+      "history_end": 1302,
+      "winner": [
+        7,
+        14,
+        17,
+        30,
+        31
+      ],
+      "previous_bonus": 4,
+      "excluded": false,
+      "oracle_cell": "1,2,1,1,2,0,2",
+      "population": 51,
+      "winning_P": 72,
+      "winning_T": 8,
+      "rank": 13,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1304,
+      "history_end": 1303,
+      "winner": [
+        3,
+        4,
+        6,
+        20,
+        31
+      ],
+      "previous_bonus": 22,
+      "excluded": false,
+      "oracle_cell": "1,1,2,3,0,1,1",
+      "population": 204,
+      "winning_P": 59,
+      "winning_T": 7,
+      "rank": 85,
+      "tie_group": 2,
+      "within_top150": true
+    },
+    {
+      "draw": 1305,
+      "history_end": 1304,
+      "winner": [
+        7,
+        12,
+        14,
+        29,
+        30
+      ],
+      "previous_bonus": 2,
+      "excluded": false,
+      "oracle_cell": "0,4,1,1,2,1,1",
+      "population": 378,
+      "winning_P": 66,
+      "winning_T": 6,
+      "rank": 179,
+      "tie_group": 3,
+      "within_top150": false
+    },
+    {
+      "draw": 1306,
+      "history_end": 1305,
+      "winner": [
+        5,
+        7,
+        27,
+        28,
+        29
+      ],
+      "previous_bonus": 4,
+      "excluded": false,
+      "oracle_cell": "2,2,1,2,0,3,0",
+      "population": 60,
+      "winning_P": 73,
+      "winning_T": 8,
+      "rank": 8,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1307,
+      "history_end": 1306,
+      "winner": [
+        11,
+        13,
+        16,
+        18,
+        20
+      ],
+      "previous_bonus": 16,
+      "excluded": true,
+      "oracle_cell": "0,2,1,0,4,1,0",
+      "population": 195,
+      "winning_P": 68,
+      "winning_T": 9,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1308,
+      "history_end": 1307,
+      "winner": [
+        3,
+        8,
+        12,
+        16,
+        22
+      ],
+      "previous_bonus": 19,
+      "excluded": false,
+      "oracle_cell": "1,2,1,2,2,1,0",
+      "population": 730,
+      "winning_P": 55,
+      "winning_T": 5,
+      "rank": 524,
+      "tie_group": 5,
+      "within_top150": false
+    },
+    {
+      "draw": 1309,
+      "history_end": 1308,
+      "winner": [
+        6,
+        12,
+        25,
+        27,
+        29
+      ],
+      "previous_bonus": 29,
+      "excluded": true,
+      "oracle_cell": "1,0,3,1,1,3,0",
+      "population": 12,
+      "winning_P": 58,
+      "winning_T": 5,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1310,
+      "history_end": 1309,
+      "winner": [
+        13,
+        14,
+        19,
+        24,
+        28
+      ],
+      "previous_bonus": 22,
+      "excluded": false,
+      "oracle_cell": "0,3,1,0,3,2,0",
+      "population": 300,
+      "winning_P": 75,
+      "winning_T": 7,
+      "rank": 104,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1311,
+      "history_end": 1310,
+      "winner": [
+        3,
+        11,
+        27,
+        28,
+        31
+      ],
+      "previous_bonus": 3,
+      "excluded": true,
+      "oracle_cell": "1,2,1,1,1,2,1",
+      "population": 436,
+      "winning_P": 67,
+      "winning_T": 7,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1312,
+      "history_end": 1311,
+      "winner": [
+        10,
+        12,
+        13,
+        21,
+        31
+      ],
+      "previous_bonus": 26,
+      "excluded": false,
+      "oracle_cell": "1,3,0,0,3,1,1",
+      "population": 238,
+      "winning_P": 64,
+      "winning_T": 5,
+      "rank": 161,
+      "tie_group": 1,
+      "within_top150": false
+    },
+    {
+      "draw": 1313,
+      "history_end": 1312,
+      "winner": [
+        2,
+        5,
+        9,
+        22,
+        31
+      ],
+      "previous_bonus": 23,
+      "excluded": false,
+      "oracle_cell": "1,3,0,3,0,1,1",
+      "population": 126,
+      "winning_P": 51,
+      "winning_T": 5,
+      "rank": 105,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1314,
+      "history_end": 1313,
+      "winner": [
+        18,
+        20,
+        21,
+        23,
+        30
+      ],
+      "previous_bonus": 15,
+      "excluded": false,
+      "oracle_cell": "0,4,0,0,1,3,1",
+      "population": 18,
+      "winning_P": 72,
+      "winning_T": 7,
+      "rank": 10,
+      "tie_group": 2,
+      "within_top150": true
+    },
+    {
+      "draw": 1315,
+      "history_end": 1314,
+      "winner": [
+        6,
+        15,
+        22,
+        29,
+        30
+      ],
+      "previous_bonus": 25,
+      "excluded": false,
+      "oracle_cell": "1,3,0,1,1,2,1",
+      "population": 399,
+      "winning_P": 37,
+      "winning_T": 1,
+      "rank": 389,
+      "tie_group": 2,
+      "within_top150": false
+    },
+    {
+      "draw": 1316,
+      "history_end": 1315,
+      "winner": [
+        4,
+        7,
+        10,
+        11,
+        17
+      ],
+      "previous_bonus": 13,
+      "excluded": false,
+      "oracle_cell": "0,2,2,2,3,0,0",
+      "population": 360,
+      "winning_P": 62,
+      "winning_T": 5,
+      "rank": 314,
+      "tie_group": 7,
+      "within_top150": false
+    },
+    {
+      "draw": 1317,
+      "history_end": 1316,
+      "winner": [
+        7,
+        22,
+        26,
+        30,
+        31
+      ],
+      "previous_bonus": 23,
+      "excluded": false,
+      "oracle_cell": "1,3,0,1,0,2,2",
+      "population": 32,
+      "winning_P": 57,
+      "winning_T": 5,
+      "rank": 26,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1318,
+      "history_end": 1317,
+      "winner": [
+        5,
+        7,
+        15,
+        24,
+        29
+      ],
+      "previous_bonus": 11,
+      "excluded": false,
+      "oracle_cell": "1,2,1,2,1,2,0",
+      "population": 945,
+      "winning_P": 49,
+      "winning_T": 5,
+      "rank": 628,
+      "tie_group": 5,
+      "within_top150": false
+    },
+    {
+      "draw": 1319,
+      "history_end": 1318,
+      "winner": [
+        4,
+        6,
+        16,
+        26,
+        29
+      ],
+      "previous_bonus": 12,
+      "excluded": false,
+      "oracle_cell": "1,4,0,2,1,2,0",
+      "population": 399,
+      "winning_P": 60,
+      "winning_T": 5,
+      "rank": 265,
+      "tie_group": 2,
+      "within_top150": false
+    },
+    {
+      "draw": 1320,
+      "history_end": 1319,
+      "winner": [
+        2,
+        3,
+        7,
+        25,
+        28
+      ],
+      "previous_bonus": 31,
+      "excluded": false,
+      "oracle_cell": "0,4,0,3,0,2,0",
+      "population": 220,
+      "winning_P": 61,
+      "winning_T": 5,
+      "rank": 145,
+      "tie_group": 4,
+      "within_top150": true
+    },
+    {
+      "draw": 1321,
+      "history_end": 1320,
+      "winner": [
+        1,
+        5,
+        6,
+        24,
+        25
+      ],
+      "previous_bonus": 4,
+      "excluded": false,
+      "oracle_cell": "1,4,0,3,0,2,0",
+      "population": 140,
+      "winning_P": 44,
+      "winning_T": 2,
+      "rank": 134,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1322,
+      "history_end": 1321,
+      "winner": [
+        5,
+        16,
+        18,
+        22,
+        28
+      ],
+      "previous_bonus": 11,
+      "excluded": false,
+      "oracle_cell": "1,1,2,1,2,2,0",
+      "population": 410,
+      "winning_P": 62,
+      "winning_T": 4,
+      "rank": 290,
+      "tie_group": 3,
+      "within_top150": false
+    },
+    {
+      "draw": 1323,
+      "history_end": 1322,
+      "winner": [
+        4,
+        9,
+        18,
+        24,
+        25
+      ],
+      "previous_bonus": 6,
+      "excluded": false,
+      "oracle_cell": "1,3,0,2,1,2,0",
+      "population": 1842,
+      "winning_P": 51,
+      "winning_T": 5,
+      "rank": 1423,
+      "tie_group": 5,
+      "within_top150": false
+    },
+    {
+      "draw": 1324,
+      "history_end": 1323,
+      "winner": [
+        5,
+        6,
+        14,
+        20,
+        27
+      ],
+      "previous_bonus": 15,
+      "excluded": false,
+      "oracle_cell": "0,3,0,2,1,2,0",
+      "population": 168,
+      "winning_P": 57,
+      "winning_T": 2,
+      "rank": 163,
+      "tie_group": 2,
+      "within_top150": false
+    },
+    {
+      "draw": 1325,
+      "history_end": 1324,
+      "winner": [
+        10,
+        15,
+        22,
+        23,
+        25
+      ],
+      "previous_bonus": 1,
+      "excluded": false,
+      "oracle_cell": "0,4,1,0,2,3,0",
+      "population": 345,
+      "winning_P": 40,
+      "winning_T": 3,
+      "rank": 319,
+      "tie_group": 3,
+      "within_top150": false
+    },
+    {
+      "draw": 1326,
+      "history_end": 1325,
+      "winner": [
+        4,
+        9,
+        15,
+        19,
+        26
+      ],
+      "previous_bonus": 13,
+      "excluded": false,
+      "oracle_cell": "1,4,0,2,2,1,0",
+      "population": 660,
+      "winning_P": 61,
+      "winning_T": 8,
+      "rank": 173,
+      "tie_group": 7,
+      "within_top150": false
+    },
+    {
+      "draw": 1327,
+      "history_end": 1326,
+      "winner": [
+        4,
+        9,
+        26,
+        27,
+        29
+      ],
+      "previous_bonus": 3,
+      "excluded": false,
+      "oracle_cell": "3,1,0,2,0,3,0",
+      "population": 7,
+      "winning_P": 79,
+      "winning_T": 8,
+      "rank": 2,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1328,
+      "history_end": 1327,
+      "winner": [
+        1,
+        12,
+        15,
+        27,
+        31
+      ],
+      "previous_bonus": 16,
+      "excluded": false,
+      "oracle_cell": "1,1,0,1,2,1,1",
+      "population": 376,
+      "winning_P": 58,
+      "winning_T": 4,
+      "rank": 328,
+      "tie_group": 2,
+      "within_top150": false
+    },
+    {
+      "draw": 1329,
+      "history_end": 1328,
+      "winner": [
+        5,
+        6,
+        8,
+        21,
+        30
+      ],
+      "previous_bonus": 18,
+      "excluded": false,
+      "oracle_cell": "0,3,1,3,0,1,1",
+      "population": 99,
+      "winning_P": 59,
+      "winning_T": 9,
+      "rank": 11,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1330,
+      "history_end": 1329,
+      "winner": [
+        1,
+        13,
+        24,
+        25,
+        31
+      ],
+      "previous_bonus": 23,
+      "excluded": false,
+      "oracle_cell": "0,3,1,1,1,2,1",
+      "population": 216,
+      "winning_P": 64,
+      "winning_T": 5,
+      "rank": 154,
+      "tie_group": 5,
+      "within_top150": false
+    },
+    {
+      "draw": 1331,
+      "history_end": 1330,
+      "winner": [
+        9,
+        11,
+        13,
+        27,
+        28
+      ],
+      "previous_bonus": 11,
+      "excluded": true,
+      "oracle_cell": "1,1,1,1,2,2,0",
+      "population": 474,
+      "winning_P": 67,
+      "winning_T": 3,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1332,
+      "history_end": 1331,
+      "winner": [
+        12,
+        16,
+        17,
+        20,
+        25
+      ],
+      "previous_bonus": 16,
+      "excluded": true,
+      "oracle_cell": "0,2,0,0,3,2,0",
+      "population": 109,
+      "winning_P": 52,
+      "winning_T": 4,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1333,
+      "history_end": 1332,
+      "winner": [
+        7,
+        11,
+        18,
+        25,
+        26
+      ],
+      "previous_bonus": 28,
+      "excluded": false,
+      "oracle_cell": "1,3,0,1,2,2,0",
+      "population": 2268,
+      "winning_P": 70,
+      "winning_T": 7,
+      "rank": 841,
+      "tie_group": 16,
+      "within_top150": false
+    },
+    {
+      "draw": 1334,
+      "history_end": 1333,
+      "winner": [
+        3,
+        8,
+        21,
+        27,
+        29
+      ],
+      "previous_bonus": 6,
+      "excluded": false,
+      "oracle_cell": "0,3,0,2,0,3,0",
+      "population": 66,
+      "winning_P": 62,
+      "winning_T": 8,
+      "rank": 14,
+      "tie_group": 2,
+      "within_top150": true
+    },
+    {
+      "draw": 1335,
+      "history_end": 1334,
+      "winner": [
+        12,
+        17,
+        18,
+        22,
+        31
+      ],
+      "previous_bonus": 16,
+      "excluded": false,
+      "oracle_cell": "0,4,1,0,3,1,1",
+      "population": 210,
+      "winning_P": 62,
+      "winning_T": 6,
+      "rank": 147,
+      "tie_group": 3,
+      "within_top150": true
+    },
+    {
+      "draw": 1336,
+      "history_end": 1335,
+      "winner": [
+        3,
+        20,
+        21,
+        24,
+        25
+      ],
+      "previous_bonus": 30,
+      "excluded": false,
+      "oracle_cell": "0,3,1,1,0,4,0",
+      "population": 231,
+      "winning_P": 52,
+      "winning_T": 5,
+      "rank": 177,
+      "tie_group": 1,
+      "within_top150": false
+    },
+    {
+      "draw": 1337,
+      "history_end": 1336,
+      "winner": [
+        3,
+        11,
+        17,
+        20,
+        22
+      ],
+      "previous_bonus": 26,
+      "excluded": false,
+      "oracle_cell": "2,3,0,1,2,2,0",
+      "population": 420,
+      "winning_P": 57,
+      "winning_T": 2,
+      "rank": 413,
+      "tie_group": 1,
+      "within_top150": false
+    },
+    {
+      "draw": 1338,
+      "history_end": 1337,
+      "winner": [
+        13,
+        18,
+        21,
+        28,
+        31
+      ],
+      "previous_bonus": 14,
+      "excluded": false,
+      "oracle_cell": "0,2,1,0,2,2,1",
+      "population": 180,
+      "winning_P": 75,
+      "winning_T": 6,
+      "rank": 85,
+      "tie_group": 2,
+      "within_top150": true
+    },
+    {
+      "draw": 1339,
+      "history_end": 1338,
+      "winner": [
+        6,
+        14,
+        21,
+        23,
+        31
+      ],
+      "previous_bonus": 11,
+      "excluded": false,
+      "oracle_cell": "2,2,0,1,1,2,1",
+      "population": 641,
+      "winning_P": 72,
+      "winning_T": 7,
+      "rank": 277,
+      "tie_group": 5,
+      "within_top150": false
+    },
+    {
+      "draw": 1340,
+      "history_end": 1339,
+      "winner": [
+        8,
+        19,
+        22,
+        24,
+        27
+      ],
+      "previous_bonus": 22,
+      "excluded": true,
+      "oracle_cell": "0,4,0,1,1,3,0",
+      "population": 460,
+      "winning_P": 55,
+      "winning_T": 12,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1341,
+      "history_end": 1340,
+      "winner": [
+        5,
+        12,
+        16,
+        24,
+        28
+      ],
+      "previous_bonus": 25,
+      "excluded": false,
+      "oracle_cell": "1,2,0,1,2,2,0",
+      "population": 1218,
+      "winning_P": 60,
+      "winning_T": 9,
+      "rank": 302,
+      "tie_group": 6,
+      "within_top150": false
+    },
+    {
+      "draw": 1342,
+      "history_end": 1341,
+      "winner": [
+        1,
+        9,
+        13,
+        19,
+        23
+      ],
+      "previous_bonus": 31,
+      "excluded": false,
+      "oracle_cell": "0,4,0,2,2,1,0",
+      "population": 1680,
+      "winning_P": 79,
+      "winning_T": 12,
+      "rank": 80,
+      "tie_group": 3,
+      "within_top150": true
+    },
+    {
+      "draw": 1343,
+      "history_end": 1342,
+      "winner": [
+        4,
+        13,
+        22,
+        29,
+        30
+      ],
+      "previous_bonus": 11,
+      "excluded": false,
+      "oracle_cell": "1,3,0,1,1,2,1",
+      "population": 749,
+      "winning_P": 65,
+      "winning_T": 7,
+      "rank": 238,
+      "tie_group": 9,
+      "within_top150": false
+    },
+    {
+      "draw": 1344,
+      "history_end": 1343,
+      "winner": [
+        2,
+        5,
+        21,
+        24,
+        28
+      ],
+      "previous_bonus": 9,
+      "excluded": false,
+      "oracle_cell": "0,5,0,2,0,3,0",
+      "population": 100,
+      "winning_P": 64,
+      "winning_T": 4,
+      "rank": 78,
+      "tie_group": 2,
+      "within_top150": true
+    },
+    {
+      "draw": 1345,
+      "history_end": 1344,
+      "winner": [
+        3,
+        11,
+        14,
+        30,
+        31
+      ],
+      "previous_bonus": 12,
+      "excluded": false,
+      "oracle_cell": "0,4,0,1,2,0,2",
+      "population": 41,
+      "winning_P": 93,
+      "winning_T": 14,
+      "rank": 5,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1346,
+      "history_end": 1345,
+      "winner": [
+        5,
+        16,
+        20,
+        23,
+        30
+      ],
+      "previous_bonus": 28,
+      "excluded": false,
+      "oracle_cell": "1,3,1,1,1,2,1",
+      "population": 784,
+      "winning_P": 64,
+      "winning_T": 5,
+      "rank": 539,
+      "tie_group": 6,
+      "within_top150": false
+    },
+    {
+      "draw": 1347,
+      "history_end": 1346,
+      "winner": [
+        4,
+        16,
+        18,
+        27,
+        31
+      ],
+      "previous_bonus": 2,
+      "excluded": false,
+      "oracle_cell": "1,2,0,1,2,1,1",
+      "population": 425,
+      "winning_P": 81,
+      "winning_T": 10,
+      "rank": 36,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1348,
+      "history_end": 1347,
+      "winner": [
+        4,
+        16,
+        20,
+        26,
+        28
+      ],
+      "previous_bonus": 24,
+      "excluded": false,
+      "oracle_cell": "2,3,0,1,1,3,0",
+      "population": 259,
+      "winning_P": 69,
+      "winning_T": 8,
+      "rank": 99,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1349,
+      "history_end": 1348,
+      "winner": [
+        2,
+        3,
+        15,
+        28,
+        29
+      ],
+      "previous_bonus": 29,
+      "excluded": true,
+      "oracle_cell": "1,3,1,2,1,2,0",
+      "population": 198,
+      "winning_P": 56,
+      "winning_T": 4,
+      "rank": null,
+      "tie_group": null,
+      "within_top150": false
+    },
+    {
+      "draw": 1350,
+      "history_end": 1349,
+      "winner": [
+        2,
+        3,
+        11,
+        22,
+        28
+      ],
+      "previous_bonus": 20,
+      "excluded": false,
+      "oracle_cell": "3,0,1,2,1,2,0",
+      "population": 48,
+      "winning_P": 74,
+      "winning_T": 6,
+      "rank": 30,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1351,
+      "history_end": 1350,
+      "winner": [
+        4,
+        9,
+        10,
+        19,
+        29
+      ],
+      "previous_bonus": 15,
+      "excluded": false,
+      "oracle_cell": "0,3,0,2,2,1,0",
+      "population": 660,
+      "winning_P": 60,
+      "winning_T": 5,
+      "rank": 465,
+      "tie_group": 11,
+      "within_top150": false
+    },
+    {
+      "draw": 1352,
+      "history_end": 1351,
+      "winner": [
+        5,
+        8,
+        10,
+        11,
+        29
+      ],
+      "previous_bonus": 6,
+      "excluded": false,
+      "oracle_cell": "2,3,0,2,2,1,0",
+      "population": 528,
+      "winning_P": 68,
+      "winning_T": 7,
+      "rank": 231,
+      "tie_group": 7,
+      "within_top150": false
+    },
+    {
+      "draw": 1353,
+      "history_end": 1352,
+      "winner": [
+        6,
+        11,
+        13,
+        14,
+        18
+      ],
+      "previous_bonus": 27,
+      "excluded": false,
+      "oracle_cell": "1,2,0,1,4,0,0",
+      "population": 126,
+      "winning_P": 64,
+      "winning_T": 9,
+      "rank": 61,
+      "tie_group": 1,
+      "within_top150": true
+    },
+    {
+      "draw": 1354,
+      "history_end": 1353,
+      "winner": [
+        11,
+        13,
+        15,
+        16,
+        26
+      ],
+      "previous_bonus": 5,
+      "excluded": false,
+      "oracle_cell": "2,1,0,0,4,1,0",
+      "population": 210,
+      "winning_P": 67,
+      "winning_T": 11,
+      "rank": 33,
+      "tie_group": 2,
+      "within_top150": true
+    },
+    {
+      "draw": 1355,
+      "history_end": 1354,
+      "winner": [
+        3,
+        6,
+        10,
+        23,
+        27
+      ],
+      "previous_bonus": 2,
+      "excluded": false,
+      "oracle_cell": "0,3,1,2,1,2,0",
+      "population": 924,
+      "winning_P": 48,
+      "winning_T": 4,
+      "rank": 774,
+      "tie_group": 3,
+      "within_top150": false
+    },
+    {
+      "draw": 1356,
+      "history_end": 1355,
+      "winner": [
+        6,
+        7,
+        20,
+        22,
+        24
+      ],
+      "previous_bonus": 15,
+      "excluded": false,
+      "oracle_cell": "1,3,0,2,0,3,0",
+      "population": 520,
+      "winning_P": 44,
+      "winning_T": 4,
+      "rank": 407,
+      "tie_group": 3,
+      "within_top150": false
+    },
+    {
+      "draw": 1357,
+      "history_end": 1356,
+      "winner": [
+        7,
+        9,
+        21,
+        25,
+        28
+      ],
+      "previous_bonus": 5,
+      "excluded": false,
+      "oracle_cell": "1,4,0,2,0,3,0",
+      "population": 650,
+      "winning_P": 62,
+      "winning_T": 7,
+      "rank": 245,
+      "tie_group": 6,
+      "within_top150": false
+    },
+    {
+      "draw": 1358,
+      "history_end": 1357,
+      "winner": [
+        1,
+        6,
+        22,
+        27,
+        29
+      ],
+      "previous_bonus": 15,
+      "excluded": false,
+      "oracle_cell": "0,4,0,2,0,3,0",
+      "population": 315,
+      "winning_P": 69,
+      "winning_T": 6,
+      "rank": 99,
+      "tie_group": 2,
+      "within_top150": true
+    },
+    {
+      "draw": 1359,
+      "history_end": 1358,
+      "winner": [
+        1,
+        3,
+        15,
+        16,
+        20
+      ],
+      "previous_bonus": 28,
+      "excluded": false,
+      "oracle_cell": "1,1,3,2,2,1,0",
+      "population": 162,
+      "winning_P": 67,
+      "winning_T": 5,
+      "rank": 115,
+      "tie_group": 1,
+      "within_top150": true
+    }
+  ]
+}
