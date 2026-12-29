@@ -1,0 +1,209 @@
+{
+  "draw": 1419,
+  "input_source": "user supplied photo; independently verified result pending",
+  "winner": [
+    2,
+    18,
+    21,
+    24,
+    28
+  ],
+  "bonus": 19,
+  "prediction_status": "generated after scheduled draw, without consulting 1419 result; not a prespecified prospective prediction",
+  "history_through": 1418,
+  "groups": {
+    "A": [],
+    "B": [
+      2,
+      21
+    ],
+    "C": [
+      24
+    ],
+    "D": [],
+    "O": [
+      18,
+      28
+    ]
+  },
+  "classification": {
+    "fine": [
+      0,
+      2,
+      1,
+      0,
+      2
+    ],
+    "coarse": [
+      0,
+      3,
+      0
+    ],
+    "band": [
+      1,
+      1,
+      3,
+      0
+    ],
+    "key": "0-3-0|1-1-3-0"
+  },
+  "winning_band_last500": 33,
+  "winning_joint_last500": 0,
+  "prediction_coverage": {
+    "numbers": [
+      21,
+      24
+    ],
+    "missing": [
+      2,
+      18,
+      28
+    ],
+    "pairs": [
+      "21,24"
+    ],
+    "triples": [],
+    "matching_fine": [],
+    "matching_coarse": [],
+    "matching_band": [],
+    "matching_joint": [],
+    "best": 2
+  },
+  "winning_cell_diagnostic": {
+    "P": 72,
+    "T": 11,
+    "rank": 59,
+    "population": 780,
+    "rule": "T descending then P+5T descending then numeric lex; previous bonus 20 excluded",
+    "note": "oracle cell selected after draw, not a predictive test"
+  },
+  "tickets": [
+    {
+      "ticket": 1,
+      "numbers": [
+        7,
+        9,
+        11,
+        14,
+        30
+      ],
+      "matching": [],
+      "bonus": false
+    },
+    {
+      "ticket": 2,
+      "numbers": [
+        3,
+        10,
+        14,
+        21,
+        31
+      ],
+      "matching": [
+        21
+      ],
+      "bonus": false
+    },
+    {
+      "ticket": 3,
+      "numbers": [
+        4,
+        15,
+        16,
+        26,
+        27
+      ],
+      "matching": [],
+      "bonus": false
+    },
+    {
+      "ticket": 4,
+      "numbers": [
+        4,
+        5,
+        11,
+        29,
+        30
+      ],
+      "matching": [],
+      "bonus": false
+    },
+    {
+      "ticket": 5,
+      "numbers": [
+        1,
+        3,
+        16,
+        27,
+        31
+      ],
+      "matching": [],
+      "bonus": false
+    },
+    {
+      "ticket": 6,
+      "numbers": [
+        1,
+        16,
+        17,
+        22,
+        23
+      ],
+      "matching": [],
+      "bonus": false
+    },
+    {
+      "ticket": 7,
+      "numbers": [
+        1,
+        4,
+        11,
+        25,
+        26
+      ],
+      "matching": [],
+      "bonus": false
+    },
+    {
+      "ticket": 8,
+      "numbers": [
+        13,
+        19,
+        21,
+        24,
+        25
+      ],
+      "matching": [
+        21,
+        24
+      ],
+      "bonus": true
+    },
+    {
+      "ticket": 9,
+      "numbers": [
+        13,
+        14,
+        22,
+        24,
+        31
+      ],
+      "matching": [
+        24
+      ],
+      "bonus": false
+    },
+    {
+      "ticket": 10,
+      "numbers": [
+        25,
+        26,
+        27,
+        30,
+        31
+      ],
+      "matching": [],
+      "bonus": false
+    }
+  ]
+}
