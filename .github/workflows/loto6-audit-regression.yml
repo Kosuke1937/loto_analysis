@@ -1,0 +1,32 @@
+name: Loto6 audit regression
+on:
+  pull_request:
+    paths:
+      - 'scripts/audit_loto6_forecast.py'
+      - 'tests/test_loto6_audit.py'
+      - '.github/workflows/loto6-audit-regression.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run source-aware Loto6 audit regression
+        run: python -m unittest discover -s tests -v
+      - name: Verify saved 2158 predraw regression
+        run: |
+          python scripts/audit_loto6_forecast.py --forecast data/loto6-forecast-2158-predraw.json > /tmp/loto6-audit-2158.json
+          python - <<'PY'
+          import json
+          x=json.load(open('/tmp/loto6-audit-2158.json'))
+          assert x['status']=='HISTORY_RESULT_AVAILABLE'
+          assert x['evaluation']['maximum_match']==2
+          assert x['evaluation']['winner_subset_recall']['2']['covered']==2
+          assert x['evaluation']['winner_subset_recall']['3']['covered']==0
+          print('2158 frozen-forecast audit: pass')
+          PY
